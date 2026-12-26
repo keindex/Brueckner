@@ -1,0 +1,9 @@
+# Intermediate convergence grid; every coefficient must be checked separately.
+[grid]
+j_max = 6
+n_k = 8
+n_tail = 44
+n_theta = 64
+n_s = 6
+n_q = 6
+n_t = 3

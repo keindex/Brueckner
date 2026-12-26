@@ -1,0 +1,18 @@
+# Example for a denser quadrature. Omitted values use module defaults.
+[grid]
+j_max = 10
+n_k = 12
+n_tail = 64
+n_theta = 96
+n_s = 12
+n_q = 10
+n_t = 3
+k_max = 40000.0 # MeV; numerical integration limit, not the meson form-factor cutoff
+
+[solver]
+fit_low = 0.0
+fit_high = 1.0
+tolerance = 0.0001 # MeV
+max_iterations = 20
+initial_mass_ratio = 0.65
+angle_average_start = false # Eq. (100); set true for the average in Eq. (96)

@@ -1,0 +1,13 @@
+﻿[mesh]
+j_max = 10
+momentum = 240
+angle = 64
+forward = true
+cutoff = 30000.0
+holes = 24
+polar = 12
+
+[solver]
+occupied = true
+tolerance = 0.0001
+energy_tolerance = 0.00001

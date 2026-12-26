@@ -1,0 +1,91 @@
+{
+  "A": {
+    "points": [
+      {
+        "potential": "A",
+        "kf_fm_inv": 1.24,
+        "density_fm3": 0.12878760029392575,
+        "energy_mev": -14.153577308887591,
+        "mass_ratio": 0.754741791696422,
+        "fermi_fields_mev": [
+          -230.27930848964542,
+          158.03712784104312,
+          14.076481416461634
+        ],
+        "kinetic_mev": 16.01929465734372,
+        "potential_mev": -30.172871966231313,
+        "spectrum_energy_mev": -14.153573480584214,
+        "energy_difference_mev": -3.828303377417797e-06,
+        "iterations": 9,
+        "residual_mev": 1.5161861000478893e-05,
+        "status": "converged",
+        "seconds": 9.14725580002414,
+        "file": "A-1.240000000.json"
+      },
+      {
+        "potential": "A",
+        "kf_fm_inv": 1.37,
+        "density_fm3": 0.17368835301485083,
+        "energy_mev": -14.565608313558538,
+        "mass_ratio": 0.6798926775063616,
+        "fermi_fields_mev": [
+          -300.5570878796619,
+          217.72802380090465,
+          14.976705751144047
+        ],
+        "kinetic_mev": 16.54440499307816,
+        "potential_mev": -31.1100133066367,
+        "spectrum_energy_mev": -14.565608782254458,
+        "energy_difference_mev": 4.686959194089013e-07,
+        "iterations": 11,
+        "residual_mev": 4.711589468797683e-06,
+        "status": "converged",
+        "seconds": 10.783609199977946,
+        "file": "A-1.370000000.json"
+      },
+      {
+        "potential": "A",
+        "kf_fm_inv": 1.5,
+        "density_fm3": 0.22797266319526,
+        "energy_mev": -12.580402589158062,
+        "mass_ratio": 0.5956919348059788,
+        "fermi_fields_mev": [
+          -379.6153544203616,
+          291.67236797432764,
+          13.224254622777567
+        ],
+        "kinetic_mev": 13.792331266324368,
+        "potential_mev": -26.37273385548243,
+        "spectrum_energy_mev": -12.58039618263706,
+        "energy_difference_mev": -6.406521002588761e-06,
+        "iterations": 11,
+        "residual_mev": 0.00028357181923865937,
+        "status": "converged",
+        "seconds": 10.495959900028538,
+        "file": "A-1.500000000.json"
+      },
+      {
+        "potential": "A",
+        "kf_fm_inv": 1.6,
+        "density_fm3": 0.27667437879934376,
+        "energy_mev": -7.722746457119282,
+        "mass_ratio": 0.5263154076009839,
+        "fermi_fields_mev": [
+          -444.7547796028385,
+          361.6960197530118,
+          8.08768081064601
+        ],
+        "kinetic_mev": 7.920023611246165,
+        "potential_mev": -15.642770068365447,
+        "spectrum_energy_mev": -7.722758094164874,
+        "energy_difference_mev": 1.163704559203893e-05,
+        "iterations": 15,
+        "residual_mev": 4.9098003444214555e-05,
+        "status": "converged",
+        "seconds": 12.082608900032938,
+        "file": "A-1.600000000.json"
+      }
+    ],
+    "saturation": null
+  }
+}

@@ -1,0 +1,20 @@
+# Keep the 100 GeV grid intact and integrate 100 to 150 GeV separately.
+[grid]
+j_max = 10
+n_k = 12
+n_tail = 160
+tail_split = 100000.0 # MeV
+n_tail_upper = 32 # 128 + 32 nodes in total
+n_theta = 96
+n_s = 12
+n_q = 10
+n_t = 3
+k_max = 150000.0 # MeV = 150 GeV
+
+[solver]
+fit_low = 0.0
+fit_high = 1.0
+tolerance = 0.0001
+max_iterations = 20
+initial_mass_ratio = 0.65
+angle_average_start = false

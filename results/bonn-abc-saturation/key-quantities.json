@@ -1,0 +1,133 @@
+{
+  "system": "zero-temperature symmetric nuclear matter; full Dirac space RBHF; occupied negative-energy prescription",
+  "density": "rho = 2 k_F^3 / (3 pi^2); total baryon density in fm^-3",
+  "saturation": "interior minimum of nine-point quartic fit of E20/A versus density; positive curvature; independent re-solve",
+  "paper": "Wang et al., arXiv:2103.12960v1, Table I (reference only)",
+  "runs": {
+    "30gev": {
+      "configuration": "config/wang-refined.toml",
+      "data": "results/bonn-abc-saturation/30gev/scan.json",
+      "potentials": {
+        "A": {
+          "density_fm3": 0.17357424457995788,
+          "kf_fm_inv": 1.3696999169295667,
+          "energy_mev": -14.807160171833758,
+          "incompressibility_mev": 233.1013718755825,
+          "mass_ratio_at_minimum": 0.5812765579522696,
+          "converged_scan_points": 17,
+          "confirmed": true,
+          "check_file": "A-1.369699917.json",
+          "energy_check_minus_fit_mev": 4.577010919604163e-06,
+          "max_refit_shift_fm3": 3.817338012579441e-06,
+          "spline_minus_fit_fm3": -2.6966330070321565e-06,
+          "max_E20_E21_difference_mev": 0.0001710066625264517,
+          "max_field_residual_mev": 0.0007719458172346094
+        },
+        "B": {
+          "density_fm3": 0.15367509547152272,
+          "kf_fm_inv": 1.3152192761133386,
+          "energy_mev": -13.037643197596,
+          "incompressibility_mev": 155.4340817950721,
+          "mass_ratio_at_minimum": 0.6283337194760051,
+          "converged_scan_points": 17,
+          "confirmed": true,
+          "check_file": "B-1.315219276.json",
+          "energy_check_minus_fit_mev": -5.590145431000337e-07,
+          "max_refit_shift_fm3": 2.1342638009680392e-06,
+          "spline_minus_fit_fm3": -1.0193892241161517e-06,
+          "max_E20_E21_difference_mev": 0.0001304711907721412,
+          "max_field_residual_mev": 0.0006088948280762452
+        },
+        "C": {
+          "density_fm3": 0.13710913402923133,
+          "kf_fm_inv": 1.2661518603736983,
+          "energy_mev": -12.017211649647992,
+          "incompressibility_mev": 125.44827551107295,
+          "mass_ratio_at_minimum": 0.6734410521316281,
+          "converged_scan_points": 17,
+          "confirmed": true,
+          "check_file": "C-1.266151860.json",
+          "energy_check_minus_fit_mev": -1.8204922103137733e-06,
+          "max_refit_shift_fm3": 1.1847244321128159e-06,
+          "spline_minus_fit_fm3": 3.98685068725424e-06,
+          "max_E20_E21_difference_mev": 7.265860347160924e-06,
+          "max_field_residual_mev": 5.96104325900626e-05
+        }
+      }
+    },
+    "3gev": {
+      "configuration": "results/bonn-abc-saturation/cutoff-3gev.toml",
+      "data": "results/bonn-abc-saturation/3gev/scan.json",
+      "potentials": {
+        "A": {
+          "density_fm3": 0.19088489584375745,
+          "kf_fm_inv": 1.4137985218189695,
+          "energy_mev": -15.666537972869104,
+          "incompressibility_mev": 217.2512186470216,
+          "mass_ratio_at_minimum": 0.5465184720297149,
+          "converged_scan_points": 17,
+          "confirmed": true,
+          "check_file": "A-1.413798522.json",
+          "energy_check_minus_fit_mev": 8.820212080706824e-07,
+          "max_refit_shift_fm3": 3.4653203975776314e-07,
+          "spline_minus_fit_fm3": -5.169472970800726e-07,
+          "max_E20_E21_difference_mev": 8.705008461618036e-06,
+          "max_field_residual_mev": 0.0001552005856790828
+        },
+        "B": {
+          "density_fm3": 0.16329436860470087,
+          "kf_fm_inv": 1.3421078114802916,
+          "energy_mev": -13.607689317607342,
+          "incompressibility_mev": 157.0114040088467,
+          "mass_ratio_at_minimum": 0.6072330258450243,
+          "converged_scan_points": 18,
+          "confirmed": true,
+          "check_file": "B-1.342107811.json",
+          "energy_check_minus_fit_mev": -7.394623970924386e-07,
+          "max_refit_shift_fm3": 1.9328890185632552e-07,
+          "spline_minus_fit_fm3": -1.893961987242676e-09,
+          "max_E20_E21_difference_mev": 1.1639202089241962e-05,
+          "max_field_residual_mev": 0.0001317431754994658
+        },
+        "C": {
+          "density_fm3": 0.14248875789964788,
+          "kf_fm_inv": 1.282499491831168,
+          "energy_mev": -12.40601753960252,
+          "incompressibility_mev": 129.40282066353038,
+          "mass_ratio_at_minimum": 0.6562251927731395,
+          "converged_scan_points": 18,
+          "confirmed": true,
+          "check_file": "C-1.282499492.json",
+          "energy_check_minus_fit_mev": 5.663112645493129e-08,
+          "max_refit_shift_fm3": 1.3242778090782892e-07,
+          "spline_minus_fit_fm3": -2.1765928781558586e-09,
+          "max_E20_E21_difference_mev": 1.8850881136955877e-05,
+          "max_field_residual_mev": 0.00015812559230088397
+        }
+      }
+    }
+  },
+  "comparison": {
+    "A": {
+      "3gev_minus_30gev_fm3": 0.017310651263799576,
+      "paper_density_fm3": 0.188,
+      "30gev_minus_paper_fm3": -0.014425755420042125,
+      "3gev_minus_paper_fm3": 0.0028848958437574512,
+      "archived_30gev_96pt_tighter_fm3": 0.17456658933868044
+    },
+    "B": {
+      "3gev_minus_30gev_fm3": 0.009619273133178147,
+      "paper_density_fm3": 0.164,
+      "30gev_minus_paper_fm3": -0.010324904528477286,
+      "3gev_minus_paper_fm3": -0.0007056313952991389,
+      "archived_30gev_96pt_tighter_fm3": 0.15405833460830026
+    },
+    "C": {
+      "3gev_minus_30gev_fm3": 0.0053796238704165444,
+      "paper_density_fm3": 0.144,
+      "30gev_minus_paper_fm3": -0.006890865970768656,
+      "3gev_minus_paper_fm3": -0.0015112421003521115,
+      "archived_30gev_96pt_tighter_fm3": 0.13720814872894932
+    }
+  }
+}

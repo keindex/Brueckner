@@ -1,0 +1,19 @@
+# Published orders, not a claim about the unspecified mapping of the momentum tail.
+[mesh]
+j_max = 10
+momentum = 24
+angle = 12
+holes = 24
+polar = 12
+scale = 600.0
+
+[sampling]
+total = 13
+relative = 15
+positive = 11
+negative = 5
+
+[solver]
+occupied = true
+tolerance = 0.001
+energy_tolerance = 0.0001

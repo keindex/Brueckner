@@ -1,0 +1,18 @@
+# Bonn B saturation scan and reference grid for the fixed-order cutoff test.
+[grid]
+j_max = 10
+n_k = 12
+n_tail = 128
+n_theta = 96
+n_s = 12
+n_q = 10
+n_t = 3
+k_max = 100000.0 # MeV = 100 GeV
+
+[solver]
+fit_low = 0.0
+fit_high = 1.0
+tolerance = 0.0001
+max_iterations = 20
+initial_mass_ratio = 0.65
+angle_average_start = false

@@ -1,0 +1,1603 @@
+{
+  "paper": "2103.12960v1",
+  "schema": 1,
+  "potential": "C",
+  "kf_fm_inv": 1.24,
+  "density_fm3": 0.12878760029392575,
+  "mesh": {
+    "j_max": 10,
+    "momentum": 168,
+    "angle": 64,
+    "holes": 24,
+    "polar": 12,
+    "scale": 600.0,
+    "cutoff": 30000.0,
+    "extra": 0,
+    "forward": true
+  },
+  "sampling": {
+    "total": 13,
+    "relative": 15,
+    "positive": 11,
+    "negative": 5
+  },
+  "settings": {
+    "tolerance": 0.0001,
+    "energy_tolerance": 1e-05,
+    "max_iter": 200,
+    "mixing": 0.03,
+    "linear": false,
+    "occupied": true
+  },
+  "M_mev": 938.926,
+  "hbar_c_mev_fm": 197.327,
+  "mesons": [
+    {
+      "name": "pi",
+      "mass": 138.03,
+      "coupling": 14.6,
+      "cutoff": 1300,
+      "isovector": true,
+      "tensor_ratio": 0.0
+    },
+    {
+      "name": "eta",
+      "mass": 548.8,
+      "coupling": 3,
+      "cutoff": 1500,
+      "isovector": false,
+      "tensor_ratio": 0.0
+    },
+    {
+      "name": "rho",
+      "mass": 769.0,
+      "coupling": 0.95,
+      "cutoff": 1300,
+      "isovector": true,
+      "tensor_ratio": 6.1
+    },
+    {
+      "name": "omega",
+      "mass": 782.6,
+      "coupling": 20,
+      "cutoff": 1500,
+      "isovector": false,
+      "tensor_ratio": 0.0
+    },
+    {
+      "name": "delta",
+      "mass": 983.0,
+      "coupling": 5.0742,
+      "cutoff": 1500,
+      "isovector": true,
+      "tensor_ratio": 0.0
+    },
+    {
+      "name": "sigma",
+      "mass": 550.0,
+      "coupling": 8.0279,
+      "cutoff": 1800,
+      "isovector": false,
+      "tensor_ratio": 0.0
+    }
+  ],
+  "history": [
+    {
+      "iteration": 1,
+      "residual_mev": 15302.881881343004,
+      "change_mev": null,
+      "nearest_table_pole_mev": 0.007951755038986263,
+      "fermi_fields_mev": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "kinetic_mev": 18.903548536913945,
+      "potential_mev": -39.353333777009304,
+      "energy_mev": -20.44978524009536,
+      "spectrum_energy_mev": 18.903548536913945,
+      "energy_difference_mev": -39.353333777009304
+    },
+    {
+      "iteration": 2,
+      "residual_mev": 299.62603425939545,
+      "change_mev": 1.5023675210192096,
+      "nearest_table_pole_mev": 0.14820454055802657,
+      "fermi_fields_mev": [
+        -4.868947030686473,
+        2.4977778494306597,
+        -0.16852411587784658
+      ],
+      "kinetic_mev": 17.047607557342417,
+      "potential_mev": -31.949003189391657,
+      "energy_mev": -14.90139563204924,
+      "spectrum_energy_mev": 17.401181015894736,
+      "energy_difference_mev": -32.30257664794398
+    },
+    {
+      "iteration": 3,
+      "residual_mev": 292.34245634737505,
+      "change_mev": 0.9428458427491933,
+      "nearest_table_pole_mev": 0.14745650615486738,
+      "fermi_fields_mev": [
+        -13.760570373897018,
+        9.083260506447115,
+        0.6725354893428293
+      ],
+      "kinetic_mev": 17.080008709969775,
+      "potential_mev": -31.763954410857995,
+      "energy_mev": -14.68394570088822,
+      "spectrum_energy_mev": 16.458335173145542,
+      "energy_difference_mev": -31.142280874033762
+    },
+    {
+      "iteration": 4,
+      "residual_mev": 87.29341921731321,
+      "change_mev": 37.381189902288384,
+      "nearest_table_pole_mev": 0.14675904667842588,
+      "fermi_fields_mev": [
+        -351.810440409133,
+        260.5208116761685,
+        31.37386694212817
+      ],
+      "kinetic_mev": 8.848007745670088,
+      "potential_mev": -23.77326370242813,
+      "energy_mev": -14.925255956758043,
+      "spectrum_energy_mev": -20.92285472914284,
+      "energy_difference_mev": 5.997598772384798
+    },
+    {
+      "iteration": 5,
+      "residual_mev": 68.69207739062125,
+      "change_mev": 13.672808615283543,
+      "nearest_table_pole_mev": 0.1441208838230068,
+      "fermi_fields_mev": [
+        -235.27986377505204,
+        174.41271292248342,
+        19.415268779060728
+      ],
+      "kinetic_mev": 14.77908925077304,
+      "potential_mev": -26.90545855571863,
+      "energy_mev": -12.126369304945591,
+      "spectrum_energy_mev": -7.250046113859298,
+      "energy_difference_mev": -4.876323191086293
+    },
+    {
+      "iteration": 6,
+      "residual_mev": 191.0268055834738,
+      "change_mev": 0.8222285786010843,
+      "nearest_table_pole_mev": 0.14459866011043232,
+      "fermi_fields_mev": [
+        -228.03925815970294,
+        169.1258051133335,
+        18.527808713852203
+      ],
+      "kinetic_mev": 15.012687130523318,
+      "potential_mev": -27.093142662414895,
+      "energy_mev": -12.080455531891577,
+      "spectrum_energy_mev": -6.427817535258214,
+      "energy_difference_mev": -5.652637996633363
+    },
+    {
+      "iteration": 7,
+      "residual_mev": 309.02175804187783,
+      "change_mev": 0.17170653623588805,
+      "nearest_table_pole_mev": 0.146495784822946,
+      "fermi_fields_mev": [
+        -230.15132828921926,
+        171.0016983693577,
+        18.087130305434588
+      ],
+      "kinetic_mev": 15.008397913100112,
+      "potential_mev": -27.063198765287915,
+      "energy_mev": -12.054800852187803,
+      "spectrum_energy_mev": -6.599524071494102,
+      "energy_difference_mev": -5.455276780693701
+    },
+    {
+      "iteration": 8,
+      "residual_mev": 169.061922011409,
+      "change_mev": 0.06990223849049926,
+      "nearest_table_pole_mev": 0.1472875248150558,
+      "fermi_fields_mev": [
+        -230.81661007025352,
+        171.5698539091659,
+        17.93555955494959
+      ],
+      "kinetic_mev": 15.010612984535896,
+      "potential_mev": -27.056452039849315,
+      "energy_mev": -12.045839055313419,
+      "spectrum_energy_mev": -6.669426309984601,
+      "energy_difference_mev": -5.3764127453288175
+    },
+    {
+      "iteration": 9,
+      "residual_mev": 72.96161476025412,
+      "change_mev": 0.10017722207726365,
+      "nearest_table_pole_mev": 0.1484019809563506,
+      "fermi_fields_mev": [
+        -231.8885820072336,
+        172.50374429265872,
+        17.698923799795544
+      ],
+      "kinetic_mev": 15.010958191825466,
+      "potential_mev": -27.04179847218033,
+      "energy_mev": -12.030840280354862,
+      "spectrum_energy_mev": -6.769603532061865,
+      "energy_difference_mev": -5.261236748292998
+    },
+    {
+      "iteration": 10,
+      "residual_mev": 354.7681483955575,
+      "change_mev": 0.43198614223820186,
+      "nearest_table_pole_mev": 0.14364390615128286,
+      "fermi_fields_mev": [
+        -227.00306403837152,
+        168.21153009008742,
+        18.764961946331358
+      ],
+      "kinetic_mev": 15.01489943022716,
+      "potential_mev": -27.116338018427932,
+      "energy_mev": -12.101438588200772,
+      "spectrum_energy_mev": -6.337617389823663,
+      "energy_difference_mev": -5.763821198377109
+    },
+    {
+      "iteration": 11,
+      "residual_mev": 74.91533139845006,
+      "change_mev": 0.1775837247872687,
+      "nearest_table_pole_mev": 0.1455795841059171,
+      "fermi_fields_mev": [
+        -229.34400945700378,
+        170.31071548986017,
+        18.28594361890465
+      ],
+      "kinetic_mev": 15.005511720157642,
+      "potential_mev": -27.076295514277238,
+      "energy_mev": -12.070783794119595,
+      "spectrum_energy_mev": -6.515201114610932,
+      "energy_difference_mev": -5.555582679508664
+    },
+    {
+      "iteration": 12,
+      "residual_mev": 105.11362204364553,
+      "change_mev": 0.16940682365861903,
+      "nearest_table_pole_mev": 0.14745937310362933,
+      "fermi_fields_mev": [
+        -231.2210766092282,
+        171.9558254849287,
+        17.879755195352956
+      ],
+      "kinetic_mev": 15.003090538157721,
+      "potential_mev": -27.04617695023883,
+      "energy_mev": -12.04308641208111,
+      "spectrum_energy_mev": -6.684607938269551,
+      "energy_difference_mev": -5.358478473811559
+    },
+    {
+      "iteration": 13,
+      "residual_mev": 227.56695912351364,
+      "change_mev": 0.4538121704695186,
+      "nearest_table_pole_mev": 0.1424868815447553,
+      "fermi_fields_mev": [
+        -225.98708110718582,
+        167.33971455414965,
+        19.003711052750276
+      ],
+      "kinetic_mev": 15.017083104684389,
+      "potential_mev": -27.144392381273068,
+      "energy_mev": -12.12730927658868,
+      "spectrum_energy_mev": -6.230795767800032,
+      "energy_difference_mev": -5.896513508788647
+    },
+    {
+      "iteration": 14,
+      "residual_mev": 172.8175485972468,
+      "change_mev": 0.5343657690312966,
+      "nearest_table_pole_mev": 0.14815908539367229,
+      "fermi_fields_mev": [
+        -232.90464265346958,
+        173.54180823006624,
+        17.54826817535535
+      ],
+      "kinetic_mev": 14.97537127045075,
+      "potential_mev": -26.985144088971637,
+      "energy_mev": -12.009772818520887,
+      "spectrum_energy_mev": -6.765161536831329,
+      "energy_difference_mev": -5.244611281689558
+    },
+    {
+      "iteration": 15,
+      "residual_mev": 492.78780108587625,
+      "change_mev": 0.02773687084447829,
+      "nearest_table_pole_mev": 0.14786355856813316,
+      "fermi_fields_mev": [
+        -232.57608864284148,
+        173.25052231034243,
+        17.617964240740594
+      ],
+      "kinetic_mev": 14.977437580298897,
+      "potential_mev": -26.993850818938245,
+      "energy_mev": -12.016413238639348,
+      "spectrum_energy_mev": -6.73742466598685,
+      "energy_difference_mev": -5.278988572652498
+    },
+    {
+      "iteration": 16,
+      "residual_mev": 58.21466047955386,
+      "change_mev": 0.16072368276104498,
+      "nearest_table_pole_mev": 0.1496392807182474,
+      "fermi_fields_mev": [
+        -235.27519047405787,
+        175.73714487775212,
+        17.04989787253017
+      ],
+      "kinetic_mev": 14.972684864246617,
+      "potential_mev": -26.97595917315286,
+      "energy_mev": -12.003274308906242,
+      "spectrum_energy_mev": -6.898148348747895,
+      "energy_difference_mev": -5.105125960158347
+    },
+    {
+      "iteration": 17,
+      "residual_mev": 259.4577238701795,
+      "change_mev": 0.15675026031851758,
+      "nearest_table_pole_mev": 0.1513910313415181,
+      "fermi_fields_mev": [
+        -237.03363299394692,
+        177.27993185177857,
+        16.66463410660266
+      ],
+      "kinetic_mev": 14.972299486588213,
+      "potential_mev": -26.9602344536935,
+      "energy_mev": -11.987934967105286,
+      "spectrum_energy_mev": -7.054898609066413,
+      "energy_difference_mev": -4.933036358038873
+    },
+    {
+      "iteration": 18,
+      "residual_mev": 333.991594158346,
+      "change_mev": 0.15128856824742343,
+      "nearest_table_pole_mev": 0.15303830741345337,
+      "fermi_fields_mev": [
+        -238.99758064865904,
+        179.04001578549173,
+        16.24360556808886
+      ],
+      "kinetic_mev": 14.965666934888418,
+      "potential_mev": -26.936574248047386,
+      "energy_mev": -11.970907313158968,
+      "spectrum_energy_mev": -7.206187177313836,
+      "energy_difference_mev": -4.764720135845131
+    },
+    {
+      "iteration": 19,
+      "residual_mev": 237.76136290582912,
+      "change_mev": 0.5435200286025292,
+      "nearest_table_pole_mev": 0.14716038341566673,
+      "fermi_fields_mev": [
+        -231.62867000943686,
+        172.40003190134036,
+        17.823165820707125
+      ],
+      "kinetic_mev": 14.992242311708424,
+      "potential_mev": -27.02949139511759,
+      "energy_mev": -12.037249083409165,
+      "spectrum_energy_mev": -6.662667148711307,
+      "energy_difference_mev": -5.374581934697858
+    },
+    {
+      "iteration": 20,
+      "residual_mev": 87.58765955694878,
+      "change_mev": 0.1780891095655761,
+      "nearest_table_pole_mev": 0.149117745738522,
+      "fermi_fields_mev": [
+        -233.84904674155354,
+        174.37870202281977,
+        17.339929257187475
+      ],
+      "kinetic_mev": 14.988610443394577,
+      "potential_mev": -27.003556570924843,
+      "energy_mev": -12.014946127530266,
+      "spectrum_energy_mev": -6.840756258276883,
+      "energy_difference_mev": -5.174189869253382
+    },
+    {
+      "iteration": 21,
+      "residual_mev": 109.03376172638843,
+      "change_mev": 0.272507631179451,
+      "nearest_table_pole_mev": 0.14609424700597629,
+      "fermi_fields_mev": [
+        -230.79774076371183,
+        171.70077329614094,
+        18.013065789522912
+      ],
+      "kinetic_mev": 14.989750152356464,
+      "potential_mev": -27.03901453544775,
+      "energy_mev": -12.049264383091284,
+      "spectrum_energy_mev": -6.568248627097432,
+      "energy_difference_mev": -5.481015755993852
+    },
+    {
+      "iteration": 22,
+      "residual_mev": 1829.3208739036259,
+      "change_mev": 0.3301989603387483,
+      "nearest_table_pole_mev": 0.14969073788097376,
+      "fermi_fields_mev": [
+        -234.8395583301142,
+        175.29654575593324,
+        17.12123609226193
+      ],
+      "kinetic_mev": 14.981514095730859,
+      "potential_mev": -26.986351497012713,
+      "energy_mev": -12.004837401281854,
+      "spectrum_energy_mev": -6.898447587436181,
+      "energy_difference_mev": -5.106389813845674
+    },
+    {
+      "iteration": 23,
+      "residual_mev": 77.36670878616695,
+      "change_mev": 0.18059824394015322,
+      "nearest_table_pole_mev": 0.15139742160613423,
+      "fermi_fields_mev": [
+        -238.80339891549096,
+        179.03707613035147,
+        16.375571951062486
+      ],
+      "kinetic_mev": 14.925961675221288,
+      "potential_mev": -26.89165137181471,
+      "energy_mev": -11.965689696593422,
+      "spectrum_energy_mev": -7.079045831376334,
+      "energy_difference_mev": -4.8866438652170885
+    },
+    {
+      "iteration": 24,
+      "residual_mev": 77.53067114251655,
+      "change_mev": 0.1389836164563576,
+      "nearest_table_pole_mev": 0.15299730503670617,
+      "fermi_fields_mev": [
+        -240.57836299989458,
+        180.6261584877715,
+        15.967427204897593
+      ],
+      "kinetic_mev": 14.931230210862509,
+      "potential_mev": -26.89074053881055,
+      "energy_mev": -11.959510327948042,
+      "spectrum_energy_mev": -7.218029447832691,
+      "energy_difference_mev": -4.7414808801153505
+    },
+    {
+      "iteration": 25,
+      "residual_mev": 83.93499373875966,
+      "change_mev": 0.3511831948408144,
+      "nearest_table_pole_mev": 0.148992829943154,
+      "fermi_fields_mev": [
+        -234.69544717513824,
+        175.13734265002105,
+        17.47247023696716
+      ],
+      "kinetic_mev": 14.91876940215343,
+      "potential_mev": -26.89895452961541,
+      "energy_mev": -11.98018512746198,
+      "spectrum_energy_mev": -6.866846252991877,
+      "energy_difference_mev": -5.113338874470102
+    },
+    {
+      "iteration": 26,
+      "residual_mev": 231.84882361350338,
+      "change_mev": 1.0196723753255128,
+      "nearest_table_pole_mev": 0.16045573860446893,
+      "fermi_fields_mev": [
+        -254.62433125490847,
+        194.08784589361522,
+        12.086619071744634
+      ],
+      "kinetic_mev": 14.949705209269041,
+      "potential_mev": -26.860497020128058,
+      "energy_mev": -11.910791810859017,
+      "spectrum_energy_mev": -7.88651862831739,
+      "energy_difference_mev": -4.024273182541627
+    },
+    {
+      "iteration": 27,
+      "residual_mev": 1844.8161009721407,
+      "change_mev": 0.120999019224314,
+      "nearest_table_pole_mev": 0.16175040752136738,
+      "fermi_fields_mev": [
+        -255.68888643087303,
+        194.9827544805703,
+        11.83674924711395
+      ],
+      "kinetic_mev": 14.949146785717517,
+      "potential_mev": -26.841584166153947,
+      "energy_mev": -11.89243738043643,
+      "spectrum_energy_mev": -8.007517647541704,
+      "energy_difference_mev": -3.8849197328947263
+    },
+    {
+      "iteration": 28,
+      "residual_mev": 102.09577478519378,
+      "change_mev": 0.1564601580081444,
+      "nearest_table_pole_mev": 0.1629936023882692,
+      "fermi_fields_mev": [
+        -258.2974288724104,
+        197.40555904673323,
+        11.369128867039567
+      ],
+      "kinetic_mev": 14.86825404614899,
+      "potential_mev": -26.675384268338938,
+      "energy_mev": -11.807130222189947,
+      "spectrum_energy_mev": -8.163977805549848,
+      "energy_difference_mev": -3.643152416640099
+    },
+    {
+      "iteration": 29,
+      "residual_mev": 98.01038961060698,
+      "change_mev": 0.10020056502082753,
+      "nearest_table_pole_mev": 0.16412756211229862,
+      "fermi_fields_mev": [
+        -259.43204950118644,
+        198.4000592315287,
+        11.100051417559637
+      ],
+      "kinetic_mev": 14.87488393812157,
+      "potential_mev": -26.68415000762495,
+      "energy_mev": -11.80926606950338,
+      "spectrum_energy_mev": -8.264178370570676,
+      "energy_difference_mev": -3.5450876989327043
+    },
+    {
+      "iteration": 30,
+      "residual_mev": 36.59804125149344,
+      "change_mev": 1.845799723534924,
+      "nearest_table_pole_mev": 0.18482604550490578,
+      "fermi_fields_mev": [
+        -280.34050680100853,
+        216.76498543956507,
+        6.024216928949526
+      ],
+      "kinetic_mev": 14.978080894627055,
+      "potential_mev": -26.822212845964525,
+      "energy_mev": -11.84413195133747,
+      "spectrum_energy_mev": -10.1099780941056,
+      "energy_difference_mev": -1.7341538572318704
+    },
+    {
+      "iteration": 31,
+      "residual_mev": 61.46296856524813,
+      "change_mev": 0.1258093830681446,
+      "nearest_table_pole_mev": 0.18334993262124044,
+      "fermi_fields_mev": [
+        -278.7742402617051,
+        215.37343717295602,
+        6.3604695469654935
+      ],
+      "kinetic_mev": 14.97690627483803,
+      "potential_mev": -26.82018630282266,
+      "energy_mev": -11.84328002798463,
+      "spectrum_energy_mev": -9.984168711037455,
+      "energy_difference_mev": -1.8591113169471747
+    },
+    {
+      "iteration": 32,
+      "residual_mev": 111.15368132878905,
+      "change_mev": 0.05003603087936881,
+      "nearest_table_pole_mev": 0.18380876453625206,
+      "fermi_fields_mev": [
+        -279.09028381394353,
+        215.6225414802137,
+        6.211693764758302
+      ],
+      "kinetic_mev": 14.988370885449967,
+      "potential_mev": -26.836978370262912,
+      "energy_mev": -11.848607484812945,
+      "spectrum_energy_mev": -10.034204741916824,
+      "energy_difference_mev": -1.814402742896121
+    },
+    {
+      "iteration": 33,
+      "residual_mev": 108.7865356993664,
+      "change_mev": 0.026894370276409063,
+      "nearest_table_pole_mev": 0.18405575610381675,
+      "fermi_fields_mev": [
+        -279.2628431601432,
+        215.75852593823438,
+        6.129981295209433
+      ],
+      "kinetic_mev": 14.995536510049305,
+      "potential_mev": -26.848561346938435,
+      "energy_mev": -11.85302483688913,
+      "spectrum_energy_mev": -10.061099112193233,
+      "energy_difference_mev": -1.791925724695897
+    },
+    {
+      "iteration": 34,
+      "residual_mev": 56.074144655072445,
+      "change_mev": 0.23016122303567954,
+      "nearest_table_pole_mev": 0.18610802492253242,
+      "fermi_fields_mev": [
+        -280.701910066778,
+        216.89220962582542,
+        5.446602889066772
+      ],
+      "kinetic_mev": 15.044095917537106,
+      "potential_mev": -26.916647566245786,
+      "energy_mev": -11.87255164870868,
+      "spectrum_energy_mev": -10.291260335228912,
+      "energy_difference_mev": -1.5812913134797668
+    },
+    {
+      "iteration": 35,
+      "residual_mev": 77.97360938027231,
+      "change_mev": 0.21544329255868888,
+      "nearest_table_pole_mev": 0.18422594072490028,
+      "fermi_fields_mev": [
+        -279.36767471356563,
+        215.8427616934412,
+        6.086301680090208
+      ],
+      "kinetic_mev": 15.000244440126949,
+      "potential_mev": -26.855180359769857,
+      "energy_mev": -11.854935919642909,
+      "spectrum_energy_mev": -10.075817042670224,
+      "energy_difference_mev": -1.7791188769726851
+    },
+    {
+      "iteration": 36,
+      "residual_mev": 67.55720811322146,
+      "change_mev": 0.2286697315400943,
+      "nearest_table_pole_mev": 0.18648856321760832,
+      "fermi_fields_mev": [
+        -280.87468567442573,
+        217.0391625226977,
+        5.403828335478543
+      ],
+      "kinetic_mev": 15.059047345894214,
+      "potential_mev": -26.940482624341524,
+      "energy_mev": -11.88143527844731,
+      "spectrum_energy_mev": -10.304486774210318,
+      "energy_difference_mev": -1.5769485042369915
+    },
+    {
+      "iteration": 37,
+      "residual_mev": 237.22831664363605,
+      "change_mev": 0.13191700812853924,
+      "nearest_table_pole_mev": 0.18784648588280106,
+      "fermi_fields_mev": [
+        -281.76121102107476,
+        217.74509711451654,
+        5.010347530105636
+      ],
+      "kinetic_mev": 15.094585454337448,
+      "potential_mev": -26.99308548934992,
+      "energy_mev": -11.898500035012471,
+      "spectrum_energy_mev": -10.436403782338857,
+      "energy_difference_mev": -1.4620962526736143
+    },
+    {
+      "iteration": 38,
+      "residual_mev": 82.08579281456699,
+      "change_mev": 0.0418411743754632,
+      "nearest_table_pole_mev": 0.18813209106156137,
+      "fermi_fields_mev": [
+        -281.99270552969966,
+        217.92409313640363,
+        4.886495064881672
+      ],
+      "kinetic_mev": 15.098624764146052,
+      "potential_mev": -26.991603993422647,
+      "energy_mev": -11.892979229276595,
+      "spectrum_energy_mev": -10.47824495671432,
+      "energy_difference_mev": -1.4147342725622742
+    },
+    {
+      "iteration": 39,
+      "residual_mev": 65.52141305553906,
+      "change_mev": 0.03159400894287501,
+      "nearest_table_pole_mev": 0.18836032279318715,
+      "fermi_fields_mev": [
+        -282.1768258511088,
+        218.0655758177345,
+        4.786868546608748
+      ],
+      "kinetic_mev": 15.106451727031072,
+      "potential_mev": -27.005524550121503,
+      "energy_mev": -11.899072823090432,
+      "spectrum_energy_mev": -10.509838965657195,
+      "energy_difference_mev": -1.3892338574332364
+    },
+    {
+      "iteration": 40,
+      "residual_mev": 127.85583217317432,
+      "change_mev": 0.046190193575284866,
+      "nearest_table_pole_mev": 0.1886890946418589,
+      "fermi_fields_mev": [
+        -282.444624600539,
+        218.27109227987424,
+        4.640845536217247
+      ],
+      "kinetic_mev": 15.117950517933195,
+      "potential_mev": -27.027087730074637,
+      "energy_mev": -11.909137212141442,
+      "spectrum_energy_mev": -10.55602915923248,
+      "energy_difference_mev": -1.3531080529089614
+    },
+    {
+      "iteration": 41,
+      "residual_mev": 100.58040069244441,
+      "change_mev": 0.03634437974983484,
+      "nearest_table_pole_mev": 0.1889414862380363,
+      "fermi_fields_mev": [
+        -282.65207297804955,
+        218.4299850207325,
+        4.526529210836891
+      ],
+      "kinetic_mev": 15.12644289348384,
+      "potential_mev": -27.040843053080167,
+      "energy_mev": -11.914400159596326,
+      "spectrum_energy_mev": -10.592373538982315,
+      "energy_difference_mev": -1.322026620614011
+    },
+    {
+      "iteration": 42,
+      "residual_mev": 154.11687062466098,
+      "change_mev": 0.1849242406420899,
+      "nearest_table_pole_mev": 0.19020947310650627,
+      "fermi_fields_mev": [
+        -283.7038490159076,
+        219.23409751632494,
+        3.9424143457274576
+      ],
+      "kinetic_mev": 15.170799777633533,
+      "potential_mev": -27.116679067741227,
+      "energy_mev": -11.945879290107694,
+      "spectrum_energy_mev": -10.777297779624405,
+      "energy_difference_mev": -1.168581510483289
+    },
+    {
+      "iteration": 43,
+      "residual_mev": 91.85702242045338,
+      "change_mev": 0.025252954225265967,
+      "nearest_table_pole_mev": 0.19004033894771055,
+      "fermi_fields_mev": [
+        -283.561583610829,
+        219.12574722334534,
+        4.022693573187963
+      ],
+      "kinetic_mev": 15.164480134885366,
+      "potential_mev": -27.105337124640315,
+      "energy_mev": -11.940856989754948,
+      "spectrum_energy_mev": -10.752044825399139,
+      "energy_difference_mev": -1.1888121643558094
+    },
+    {
+      "iteration": 44,
+      "residual_mev": 86.59533189585281,
+      "change_mev": 0.07353180502832402,
+      "nearest_table_pole_mev": 0.18953979403681842,
+      "fermi_fields_mev": [
+        -283.14471894537627,
+        218.80731140187186,
+        4.254940698413463
+      ],
+      "kinetic_mev": 15.146921792478906,
+      "potential_mev": -27.07587209024573,
+      "energy_mev": -11.928950297766825,
+      "spectrum_energy_mev": -10.678513020370815,
+      "energy_difference_mev": -1.25043727739601
+    },
+    {
+      "iteration": 45,
+      "residual_mev": 94.25532705316738,
+      "change_mev": 0.23264404374720016,
+      "nearest_table_pole_mev": 0.18797036286741786,
+      "fermi_fields_mev": [
+        -281.8296480796972,
+        217.80495415979263,
+        4.993542884213259
+      ],
+      "kinetic_mev": 15.088483927825678,
+      "potential_mev": -26.976316486209683,
+      "energy_mev": -11.887832558384005,
+      "spectrum_energy_mev": -10.445868976623615,
+      "energy_difference_mev": -1.4419635817603904
+    },
+    {
+      "iteration": 46,
+      "residual_mev": 240.17259481461917,
+      "change_mev": 0.5441204577356302,
+      "nearest_table_pole_mev": 0.1838362290936857,
+      "fermi_fields_mev": [
+        -278.59097177565906,
+        215.29526280902286,
+        6.695754035060168
+      ],
+      "kinetic_mev": 14.961011394185448,
+      "potential_mev": -26.752042060225534,
+      "energy_mev": -11.791030666040086,
+      "spectrum_energy_mev": -9.901748518887985,
+      "energy_difference_mev": -1.8892821471521017
+    },
+    {
+      "iteration": 47,
+      "residual_mev": 161.6936973807623,
+      "change_mev": 0.046107957317190085,
+      "nearest_table_pole_mev": 0.18426870927123673,
+      "fermi_fields_mev": [
+        -278.82855495909246,
+        215.4655906209922,
+        6.549425620287897
+      ],
+      "kinetic_mev": 14.98210125683454,
+      "potential_mev": -26.797828932727757,
+      "energy_mev": -11.815727675893218,
+      "spectrum_energy_mev": -9.947856476205175,
+      "energy_difference_mev": -1.867871199688043
+    },
+    {
+      "iteration": 48,
+      "residual_mev": 101.14200789347018,
+      "change_mev": 0.15723065144516113,
+      "nearest_table_pole_mev": 0.18562304139595653,
+      "fermi_fields_mev": [
+        -279.73407387963175,
+        216.15289821591884,
+        6.0614907601085415
+      ],
+      "kinetic_mev": 15.030242220696664,
+      "potential_mev": -26.891874546018443,
+      "energy_mev": -11.861632325321779,
+      "spectrum_energy_mev": -10.105087127650336,
+      "energy_difference_mev": -1.7565451976714428
+    },
+    {
+      "iteration": 49,
+      "residual_mev": 259.5151800124353,
+      "change_mev": 0.13456097420271362,
+      "nearest_table_pole_mev": 0.1867326589053846,
+      "fermi_fields_mev": [
+        -280.5202049966339,
+        216.755929626059,
+        5.6448537868583015
+      ],
+      "kinetic_mev": 15.065586862578243,
+      "potential_mev": -26.95645701576821,
+      "energy_mev": -11.890870153189965,
+      "spectrum_energy_mev": -10.23964810185305,
+      "energy_difference_mev": -1.6512220513369158
+    },
+    {
+      "iteration": 50,
+      "residual_mev": 107.05431136803514,
+      "change_mev": 0.0466732625189934,
+      "nearest_table_pole_mev": 0.1870619730832459,
+      "fermi_fields_mev": [
+        -280.78787166482766,
+        216.96453853639372,
+        5.5041630080937205
+      ],
+      "kinetic_mev": 15.071309605355168,
+      "potential_mev": -26.959183227654943,
+      "energy_mev": -11.887873622299775,
+      "spectrum_energy_mev": -10.286321364372043,
+      "energy_difference_mev": -1.6015522579277324
+    },
+    {
+      "iteration": 51,
+      "residual_mev": 184.2896060170732,
+      "change_mev": 0.04260585930751404,
+      "nearest_table_pole_mev": 0.18734934597091524,
+      "fermi_fields_mev": [
+        -281.02784544760704,
+        217.15214857246582,
+        5.379173838195079
+      ],
+      "kinetic_mev": 15.073703493120775,
+      "potential_mev": -26.953267184814422,
+      "energy_mev": -11.879563691693647,
+      "spectrum_energy_mev": -10.328927223679557,
+      "energy_difference_mev": -1.5506364680140905
+    },
+    {
+      "iteration": 52,
+      "residual_mev": 93.73682510392518,
+      "change_mev": 0.056282328782458535,
+      "nearest_table_pole_mev": 0.1869582406425252,
+      "fermi_fields_mev": [
+        -280.6973115824692,
+        216.89429692828526,
+        5.551267575895602
+      ],
+      "kinetic_mev": 15.065248779289732,
+      "potential_mev": -26.944972554888505,
+      "energy_mev": -11.879723775598773,
+      "spectrum_energy_mev": -10.272644894897098,
+      "energy_difference_mev": -1.6070788807016747
+    },
+    {
+      "iteration": 53,
+      "residual_mev": 166.99006966167047,
+      "change_mev": 0.04058231430019532,
+      "nearest_table_pole_mev": 0.18723491688297145,
+      "fermi_fields_mev": [
+        -280.92710165926576,
+        217.07439428122845,
+        5.4326335162409265
+      ],
+      "kinetic_mev": 15.067192519427522,
+      "potential_mev": -26.938303623388464,
+      "energy_mev": -11.871111103960942,
+      "spectrum_energy_mev": -10.313227209197294,
+      "energy_difference_mev": -1.5578838947636484
+    },
+    {
+      "iteration": 54,
+      "residual_mev": 254.45442579399955,
+      "change_mev": 0.044320049755356195,
+      "nearest_table_pole_mev": 0.18754034448784296,
+      "fermi_fields_mev": [
+        -281.18658890186174,
+        217.27765505065614,
+        5.29937528819483
+      ],
+      "kinetic_mev": 15.072022374769062,
+      "potential_mev": -26.939621097975063,
+      "energy_mev": -11.867598723206001,
+      "spectrum_energy_mev": -10.35754725895265,
+      "energy_difference_mev": -1.5100514642533511
+    },
+    {
+      "iteration": 55,
+      "residual_mev": 96.36880961895494,
+      "change_mev": 0.010649703102671992,
+      "nearest_table_pole_mev": 0.18744758214847934,
+      "fermi_fields_mev": [
+        -281.1065722117107,
+        217.21496514607134,
+        5.3404010455917446
+      ],
+      "kinetic_mev": 15.064566074726827,
+      "potential_mev": -26.920697504405517,
+      "energy_mev": -11.85613142967869,
+      "spectrum_energy_mev": -10.346897555849978,
+      "energy_difference_mev": -1.5092338738287125
+    },
+    {
+      "iteration": 56,
+      "residual_mev": 237.46364330286596,
+      "change_mev": 0.11830669912171743,
+      "nearest_table_pole_mev": 0.18822879123831626,
+      "fermi_fields_mev": [
+        -281.78036326784303,
+        217.74326586928993,
+        4.997389959182461
+      ],
+      "kinetic_mev": 15.068689572515837,
+      "potential_mev": -26.898759670682274,
+      "energy_mev": -11.830070098166438,
+      "spectrum_energy_mev": -10.465204254971695,
+      "energy_difference_mev": -1.3648658431947425
+    },
+    {
+      "iteration": 57,
+      "residual_mev": 111.31081505948742,
+      "change_mev": 0.030347785295248286,
+      "nearest_table_pole_mev": 0.18848708561245076,
+      "fermi_fields_mev": [
+        -282.0138359210865,
+        217.92663286504663,
+        4.880832436068753
+      ],
+      "kinetic_mev": 15.08978764428764,
+      "potential_mev": -26.95195000710802,
+      "energy_mev": -11.862162362820381,
+      "spectrum_energy_mev": -10.495552040266944,
+      "energy_difference_mev": -1.3666103225534378
+    },
+    {
+      "iteration": 58,
+      "residual_mev": 87.77173341804937,
+      "change_mev": 0.07280956418901496,
+      "nearest_table_pole_mev": 0.18900559211056134,
+      "fermi_fields_mev": [
+        -282.481351399715,
+        218.29234596819668,
+        4.640026744949868
+      ],
+      "kinetic_mev": 15.112205773554479,
+      "potential_mev": -26.99767783478524,
+      "energy_mev": -11.885472061230761,
+      "spectrum_energy_mev": -10.568361604455959,
+      "energy_difference_mev": -1.3171104567748024
+    },
+    {
+      "iteration": 59,
+      "residual_mev": 27.13740148137265,
+      "change_mev": 0.4775222943933386,
+      "nearest_table_pole_mev": 0.1922923357790296,
+      "fermi_fields_mev": [
+        -285.46381028633397,
+        220.61932328557802,
+        3.0803439659051257
+      ],
+      "kinetic_mev": 15.241063373573638,
+      "potential_mev": -27.248175662384252,
+      "energy_mev": -12.007112288810614,
+      "spectrum_energy_mev": -11.045883898849297,
+      "energy_difference_mev": -0.9612283899613168
+    },
+    {
+      "iteration": 60,
+      "residual_mev": 13.21729489645736,
+      "change_mev": 0.42224142247289365,
+      "nearest_table_pole_mev": 0.19503716580948094,
+      "fermi_fields_mev": [
+        -287.99221324368847,
+        222.57856814643077,
+        1.7124410198896718
+      ],
+      "kinetic_mev": 15.341891966910566,
+      "potential_mev": -27.434191479272908,
+      "energy_mev": -12.092299512362342,
+      "spectrum_energy_mev": -11.46812532132219,
+      "energy_difference_mev": -0.6241741910401508
+    },
+    {
+      "iteration": 61,
+      "residual_mev": 25.33621118929034,
+      "change_mev": 0.29260834489025456,
+      "nearest_table_pole_mev": 0.19635454070726155,
+      "fermi_fields_mev": [
+        -289.3779933366003,
+        223.5922779360398,
+        0.768673143003276
+      ],
+      "kinetic_mev": 15.399463261676601,
+      "potential_mev": -27.50773602857966,
+      "energy_mev": -12.10827276690306,
+      "spectrum_energy_mev": -11.760733666212445,
+      "energy_difference_mev": -0.34753910069061433
+    },
+    {
+      "iteration": 62,
+      "residual_mev": 24.498855277952202,
+      "change_mev": 0.010001302685054725,
+      "nearest_table_pole_mev": 0.196317349460287,
+      "fermi_fields_mev": [
+        -289.3800748992342,
+        223.5831563016909,
+        0.7386508570871541
+      ],
+      "kinetic_mev": 15.400311622855384,
+      "potential_mev": -27.50514159087357,
+      "energy_mev": -12.104829968018187,
+      "spectrum_energy_mev": -11.7707349688975,
+      "energy_difference_mev": -0.33409499912068696
+    },
+    {
+      "iteration": 63,
+      "residual_mev": 0.5598355958767343,
+      "change_mev": 0.2888354867139924,
+      "nearest_table_pole_mev": 0.1952238939795734,
+      "fermi_fields_mev": [
+        -289.44069735987694,
+        223.3177897484759,
+        -0.11439244348844202
+      ],
+      "kinetic_mev": 15.420572780757311,
+      "potential_mev": -27.423185331232126,
+      "energy_mev": -12.002612550474815,
+      "spectrum_energy_mev": -12.059570455611492,
+      "energy_difference_mev": 0.05695790513667731
+    },
+    {
+      "iteration": 64,
+      "residual_mev": 0.540848974108485,
+      "change_mev": 0.0010833539005261628,
+      "nearest_table_pole_mev": 0.19520435821164028,
+      "fermi_fields_mev": [
+        -289.44112744050204,
+        223.31613656965735,
+        -0.10026541464537175
+      ],
+      "kinetic_mev": 15.419321876759682,
+      "potential_mev": -27.42238014058991,
+      "energy_mev": -12.00305826383023,
+      "spectrum_energy_mev": -12.058487101710966,
+      "energy_difference_mev": 0.05542883788073638
+    },
+    {
+      "iteration": 65,
+      "residual_mev": 0.10929217570676997,
+      "change_mev": 0.028943964431164204,
+      "nearest_table_pole_mev": 0.19472778239924082,
+      "fermi_fields_mev": [
+        -289.4510269022843,
+        223.27627549636597,
+        0.2585550002962035
+      ],
+      "kinetic_mev": 15.3877760663255,
+      "potential_mev": -27.40290653219988,
+      "energy_mev": -12.015130465874378,
+      "spectrum_energy_mev": -12.029543137279802,
+      "energy_difference_mev": 0.014412671405423794
+    },
+    {
+      "iteration": 66,
+      "residual_mev": 0.07152659397507932,
+      "change_mev": 0.008023330347555202,
+      "nearest_table_pole_mev": 0.19488029513286165,
+      "fermi_fields_mev": [
+        -289.4402038022172,
+        223.28265499661975,
+        0.2692886374382777
+      ],
+      "kinetic_mev": 15.388306094457675,
+      "potential_mev": -27.403095697682623,
+      "energy_mev": -12.014789603224948,
+      "spectrum_energy_mev": -12.021519806932247,
+      "energy_difference_mev": 0.006730203707299154
+    },
+    {
+      "iteration": 67,
+      "residual_mev": 0.008848539943016931,
+      "change_mev": 0.00361823164814723,
+      "nearest_table_pole_mev": 0.19493596398319823,
+      "fermi_fields_mev": [
+        -289.43559668518486,
+        223.2842314506912,
+        0.2792666659667068
+      ],
+      "kinetic_mev": 15.387953390114035,
+      "potential_mev": -27.40260844904621,
+      "energy_mev": -12.014655058932174,
+      "spectrum_energy_mev": -12.0179015752841,
+      "energy_difference_mev": 0.0032465163519255213
+    },
+    {
+      "iteration": 68,
+      "residual_mev": 0.025042320977576082,
+      "change_mev": 0.002545604293118231,
+      "nearest_table_pole_mev": 0.19493069635609572,
+      "fermi_fields_mev": [
+        -289.43351515997597,
+        223.28825466757922,
+        0.2744933104074999
+      ],
+      "kinetic_mev": 15.388468183513282,
+      "potential_mev": -27.40324474972259,
+      "energy_mev": -12.014776566209306,
+      "spectrum_energy_mev": -12.015355970990981,
+      "energy_difference_mev": 0.0005794047816749526
+    },
+    {
+      "iteration": 69,
+      "residual_mev": 0.02418855209256776,
+      "change_mev": 1.7399129887962772e-05,
+      "nearest_table_pole_mev": 0.19493059892079145,
+      "fermi_fields_mev": [
+        -289.4335008504856,
+        223.28827693784137,
+        0.2744834487550762
+      ],
+      "kinetic_mev": 15.388468217486093,
+      "potential_mev": -27.403243229330247,
+      "energy_mev": -12.014775011844154,
+      "spectrum_energy_mev": -12.015338571861093,
+      "energy_difference_mev": 0.0005635600169391353
+    },
+    {
+      "iteration": 70,
+      "residual_mev": 0.0003853258143351468,
+      "change_mev": 0.0004894172657259332,
+      "nearest_table_pole_mev": 0.19492787822673563,
+      "fermi_fields_mev": [
+        -289.43310004741477,
+        223.28890235842476,
+        0.2742168989908633
+      ],
+      "kinetic_mev": 15.38846849747813,
+      "potential_mev": -27.403200355382477,
+      "energy_mev": -12.014731857904348,
+      "spectrum_energy_mev": -12.014849154595368,
+      "energy_difference_mev": 0.00011729669101967488
+    },
+    {
+      "iteration": 71,
+      "residual_mev": 6.207531446777992e-05,
+      "change_mev": 8.771049920142104e-05,
+      "nearest_table_pole_mev": 0.1949279280340761,
+      "fermi_fields_mev": [
+        -289.4330732375844,
+        223.28898783402684,
+        0.2744550048208056
+      ],
+      "kinetic_mev": 15.388450855704605,
+      "potential_mev": -27.403190647705834,
+      "energy_mev": -12.01473979200123,
+      "spectrum_energy_mev": -12.014761444096166,
+      "energy_difference_mev": 2.1652094936541744e-05
+    },
+    {
+      "iteration": 72,
+      "residual_mev": 5.906264859689703e-05,
+      "change_mev": 1.3279337736094021e-06,
+      "nearest_table_pole_mev": 0.19492793055042057,
+      "fermi_fields_mev": [
+        -289.4330722794771,
+        223.2889896722814,
+        0.2744548307926963
+      ],
+      "kinetic_mev": 15.388450917896876,
+      "potential_mev": -27.40319068212212,
+      "energy_mev": -12.014739764225244,
+      "spectrum_energy_mev": -12.014760116162392,
+      "energy_difference_mev": 2.0351937148888055e-05
+    }
+  ],
+  "p_fm_inv": [
+    0.0,
+    0.002983923601846787,
+    0.015668295297788123,
+    0.03826977775830566,
+    0.07042237325727133,
+    0.11159876869618016,
+    0.16112300122129627,
+    0.21818193579907513,
+    0.2818386877389195,
+    0.35104802527185197,
+    0.42467353858837864,
+    0.5015063021663579,
+    0.5802847264251845,
+    0.6597152735748154,
+    0.738493697833642,
+    0.8153264614116212,
+    0.888951974728148,
+    0.9581613122610804,
+    1.0218180642009247,
+    1.0788769987787037,
+    1.1284012313038199,
+    1.1695776267427285,
+    1.2017302222416941,
+    1.2243317047022118,
+    1.2370160763981533,
+    1.24
+  ],
+  "p_over_kf": [
+    0.0,
+    0.0024063900014893447,
+    0.012635722014345261,
+    0.0308627239986336,
+    0.056792236497799464,
+    0.08999900701304853,
+    0.12993790421072282,
+    0.17595317403151223,
+    0.22728926430558027,
+    0.2831032461869774,
+    0.3424786601519183,
+    0.40444056626319186,
+    0.4679715535686972,
+    0.5320284464313028,
+    0.5955594337368081,
+    0.6575213398480817,
+    0.7168967538130226,
+    0.7727107356944197,
+    0.8240468259684878,
+    0.8700620957892772,
+    0.9100009929869515,
+    0.9432077635022005,
+    0.9691372760013663,
+    0.9873642779856547,
+    0.9975936099985107,
+    1.0
+  ],
+  "field_order": [
+    "U_S",
+    "U_0",
+    "U_V"
+  ],
+  "self_energy_order": [
+    "Sigma++",
+    "Sigma-+",
+    "Sigma--"
+  ],
+  "status": "converged",
+  "iterations": 72,
+  "residual_mev": 5.906264859689703e-05,
+  "self_energies_mev": [
+    [
+      -68.77052142911737,
+      -68.77038621305873,
+      -68.7668432876615,
+      -68.7485659558155,
+      -68.69637549981168,
+      -68.58466410639699,
+      -68.38384918987114,
+      -68.0635200681729,
+      -67.59571599078845,
+      -66.95834510182665,
+      -66.13846083224811,
+      -65.13456791568431,
+      -63.958364871913865,
+      -62.63427266070167,
+      -61.19878220062836,
+      -59.697530647663,
+      -58.18296208615886,
+      -56.70774087081817,
+      -55.32246545421806,
+      -54.07234507844536,
+      -52.99411087267475,
+      -52.11337741841236,
+      -51.44440377097191,
+      -50.98994067390163,
+      -50.74369305706671,
+      -50.68733284747826
+    ],
+    [
+      5.898059818321144e-16,
+      0.2177972508137762,
+      1.143617825586469,
+      2.7931126691734853,
+      5.1388667913438315,
+      8.140550908468287,
+      11.745206982108394,
+      15.887552392543023,
+      20.49075987950466,
+      25.467857587248172,
+      30.72377973971106,
+      36.15803262894361,
+      41.66788967348418,
+      47.151713204519154,
+      52.51220254253803,
+      57.65913574880837,
+      62.511496335065836,
+      66.9985437982704,
+      71.06028383053736,
+      74.64717003650648,
+      77.71921492744276,
+      80.24481429947456,
+      82.19956178403744,
+      83.565083637577,
+      84.3286431974698,
+      84.50803680527528
+    ],
+    [
+      523.6695606659524,
+      523.6695987399503,
+      523.6706098613249,
+      523.675823216763,
+      523.6907464897296,
+      523.7226306223492,
+      523.7796851823615,
+      523.8700531975177,
+      524.0006525571362,
+      524.1760405121887,
+      524.3975209482591,
+      524.662732733924,
+      524.9657725114072,
+      525.2979692147381,
+      525.6488825114694,
+      526.0075085977676,
+      526.363223472233,
+      526.7063889483967,
+      527.0285456994833,
+      527.3222441982047,
+      527.5809614516091,
+      527.7989706114549,
+      527.9712199727137,
+      528.0934346340574,
+      528.1624807538025,
+      528.1787802259233
+    ]
+  ],
+  "pstar_mev": [
+    0.0,
+    0.595767927433595,
+    3.128312328014609,
+    7.640807923676692,
+    14.059823176179613,
+    22.279138501423827,
+    32.161957529076915,
+    43.54294620110698,
+    56.230851167477695,
+    70.01178444130187,
+    84.65311910388256,
+    99.90796357476441,
+    115.52008229320967,
+    131.2287968525899,
+    146.7740636343545,
+    161.90107592678675,
+    176.36453971653842,
+    189.93229951044123,
+    202.38854854506585,
+    213.53666051009935,
+    223.2014484299866,
+    231.23105608233917,
+    237.49879433691933,
+    241.90468223922775,
+    244.37793820050354,
+    244.9599348307927
+  ],
+  "mass_ratio_profile": [
+    0.6845118063639059,
+    0.6845118580966227,
+    0.6845132063216995,
+    0.6845201629424466,
+    0.6845400094405366,
+    0.6845825223769465,
+    0.6846590816682194,
+    0.6847815445324064,
+    0.6849611153339105,
+    0.6852071315282705,
+    0.6855257895208845,
+    0.6859191450055333,
+    0.686384125976343,
+    0.6869123361695157,
+    0.6874899060015023,
+    0.6880983897294128,
+    0.6887155057756913,
+    0.6893183513216623,
+    0.6898844862406878,
+    0.6903938026416316,
+    0.6908302140202861,
+    0.691183129696389,
+    0.6914476465212652,
+    0.6916245762208676,
+    0.6917189399390165,
+    0.6917402731637242
+  ],
+  "plus_mev": [
+    870.1554397877255,
+    870.1557469620441,
+    870.1638591457886,
+    870.2056799482327,
+    870.3253584691705,
+    870.5817883412265,
+    871.043325416641,
+    871.7812564034107,
+    872.8628140847551,
+    874.3439987081318,
+    876.2627691598359,
+    878.6337189299662,
+    881.444070801692,
+    884.6527826549899,
+    888.1909368356074,
+    891.9654396636672,
+    895.86310241825,
+    899.7600035644607,
+    903.527062642526,
+    907.0372282552762,
+    910.1726369493839,
+    912.8313060417581,
+    914.93124468084,
+    916.4140745241751,
+    917.2456546346502,
+    917.4405817840353
+  ],
+  "minus_mev": [
+    -415.2564248163478,
+    -415.25676704614693,
+    -415.26586102456594,
+    -415.31271048184476,
+    -415.44699031594575,
+    -415.7348561308525,
+    -416.2531805828981,
+    -417.08260995980027,
+    -418.29988051612156,
+    -419.970003604736,
+    -422.1389489295557,
+    -424.82750257035207,
+    -428.02698305475303,
+    -431.6970310482119,
+    -435.7662349189603,
+    -440.13498494717896,
+    -444.6806938826383,
+    -449.2642539242913,
+    -453.73755471661696,
+    -457.9511847597132,
+    -461.7613626131357,
+    -465.0360564995774,
+    -467.66039916766465,
+    -469.54096123738657,
+    -470.60969969852226,
+    -470.8626024394724
+  ],
+  "mass_ratio": 0.6917402731637242,
+  "fermi_fields_mev": [
+    -289.4330722794771,
+    223.2889896722814,
+    0.2744548307926963
+  ],
+  "kinetic_mev": 15.388450917896876,
+  "potential_mev": -27.40319068212212,
+  "energy_mev": -12.014739764225244,
+  "spectrum_energy_mev": -12.014760116162392,
+  "energy_difference_mev": 2.0351937148888055e-05,
+  "fields_mev": [
+    [
+      -296.2200676979633,
+      -296.22001912477043,
+      -296.21875324119196,
+      -296.2122214891005,
+      -296.1935870960348,
+      -296.1536705947031,
+      -296.0817870855854,
+      -295.96680351836585,
+      -295.7981998239929,
+      -295.5672088226872,
+      -295.268012548314,
+      -294.8986808565346,
+      -294.46209813353624,
+      -293.9661478497013,
+      -293.42385251763346,
+      -292.8525313249213,
+      -292.27310502405334,
+      -291.70707766695693,
+      -291.175518871976,
+      -290.6973084609034,
+      -290.28755047078886,
+      -289.9561887666884,
+      -289.7078270423746,
+      -289.5417031472457,
+      -289.45310259881904,
+      -289.4330722794771
+    ],
+    [
+      227.44950748568886,
+      227.44948995794854,
+      227.44899906061136,
+      227.44648473319398,
+      227.43918407661238,
+      227.42346610518695,
+      227.39507241687141,
+      227.3493232218052,
+      227.28146678431673,
+      227.1869975516979,
+      227.0619101151401,
+      226.90310817980708,
+      226.70854387346947,
+      226.47787580338903,
+      226.21235095832355,
+      225.91522735824415,
+      225.59120426780584,
+      225.2478748200847,
+      224.89475396295452,
+      224.5430217477815,
+      224.20563716812407,
+      223.89762477109036,
+      223.63542275658764,
+      223.43655664339428,
+      223.31797746806396,
+      223.2889896722814
+    ],
+    [
+      0.0,
+      0.0069592348519740815,
+      0.036534621787971976,
+      0.08914748796351116,
+      0.16358752844203345,
+      0.25768827091268437,
+      0.3680390670821842,
+      0.48975935568287715,
+      0.6164684320199245,
+      0.7405307584831259,
+      0.8535637548535643,
+      0.9472294871835046,
+      1.0142380819072951,
+      1.0491610638923055,
+      1.049317721935404,
+      1.0151512758157424,
+      0.9503133993571596,
+      0.8612022458990358,
+      0.7562553904899622,
+      0.645098972094108,
+      0.5374186604977649,
+      0.4418117300767818,
+      0.36497477263254896,
+      0.31097994545441765,
+      0.28126689308516256,
+      0.2744548307926963
+    ]
+  ],
+  "seconds": 308.0606303999957
+}

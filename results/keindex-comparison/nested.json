@@ -1,0 +1,198 @@
+{
+  "8": [
+    {
+      "cutoff_mev": 2000,
+      "nk": 84,
+      "potential_1P1_mev": 3.160000515060883,
+      "min_eigenvalue_minus_2EF_mev": 3.965148607676383e-06,
+      "max_eigenvalue_below_2EF_mev": null,
+      "sampled_P_with_subthreshold_states": 0,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 3000,
+      "nk": 92,
+      "potential_1P1_mev": 3.045475213636168,
+      "min_eigenvalue_minus_2EF_mev": 3.965084260926233e-06,
+      "max_eigenvalue_below_2EF_mev": null,
+      "sampled_P_with_subthreshold_states": 0,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 5000,
+      "nk": 100,
+      "potential_1P1_mev": 2.384822409559142,
+      "min_eigenvalue_minus_2EF_mev": 3.964410552725894e-06,
+      "max_eigenvalue_below_2EF_mev": null,
+      "sampled_P_with_subthreshold_states": 0,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 7500,
+      "nk": 108,
+      "potential_1P1_mev": 4.170481970774366,
+      "min_eigenvalue_minus_2EF_mev": -249.5447344353422,
+      "max_eigenvalue_below_2EF_mev": 1667.3333445447324,
+      "sampled_P_with_subthreshold_states": 13,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 10000,
+      "nk": 116,
+      "potential_1P1_mev": 3.7127416742332375,
+      "min_eigenvalue_minus_2EF_mev": -405.86734851219126,
+      "max_eigenvalue_below_2EF_mev": 1505.662145257493,
+      "sampled_P_with_subthreshold_states": 13,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 15000,
+      "nk": 124,
+      "potential_1P1_mev": 3.6333014268329173,
+      "min_eigenvalue_minus_2EF_mev": -460.173406327722,
+      "max_eigenvalue_below_2EF_mev": 1449.4748268412254,
+      "sampled_P_with_subthreshold_states": 13,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 20000,
+      "nk": 132,
+      "potential_1P1_mev": 3.6288862086914526,
+      "min_eigenvalue_minus_2EF_mev": -463.6234850272265,
+      "max_eigenvalue_below_2EF_mev": 1445.9007095156842,
+      "sampled_P_with_subthreshold_states": 13,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 30000,
+      "nk": 140,
+      "potential_1P1_mev": 3.6284743048149295,
+      "min_eigenvalue_minus_2EF_mev": -463.95270987408526,
+      "max_eigenvalue_below_2EF_mev": 1445.5600899417018,
+      "sampled_P_with_subthreshold_states": 13,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    }
+  ],
+  "16": [
+    {
+      "cutoff_mev": 2000,
+      "nk": 84,
+      "potential_1P1_mev": 3.160000515060883,
+      "min_eigenvalue_minus_2EF_mev": 3.965148607676383e-06,
+      "max_eigenvalue_below_2EF_mev": null,
+      "sampled_P_with_subthreshold_states": 0,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 3000,
+      "nk": 100,
+      "potential_1P1_mev": 3.0454710192195242,
+      "min_eigenvalue_minus_2EF_mev": 3.965084260926233e-06,
+      "max_eigenvalue_below_2EF_mev": null,
+      "sampled_P_with_subthreshold_states": 0,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 5000,
+      "nk": 116,
+      "potential_1P1_mev": 2.38283010586008,
+      "min_eigenvalue_minus_2EF_mev": 3.964406914747087e-06,
+      "max_eigenvalue_below_2EF_mev": null,
+      "sampled_P_with_subthreshold_states": 0,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 7500,
+      "nk": 132,
+      "potential_1P1_mev": 4.162868906168393,
+      "min_eigenvalue_minus_2EF_mev": -251.0040634160148,
+      "max_eigenvalue_below_2EF_mev": 1665.8276375857129,
+      "sampled_P_with_subthreshold_states": 13,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 10000,
+      "nk": 148,
+      "potential_1P1_mev": 3.7095813736485903,
+      "min_eigenvalue_minus_2EF_mev": -407.8529857704025,
+      "max_eigenvalue_below_2EF_mev": 1503.6255953990285,
+      "sampled_P_with_subthreshold_states": 13,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 15000,
+      "nk": 164,
+      "potential_1P1_mev": 3.6302253553221067,
+      "min_eigenvalue_minus_2EF_mev": -462.6889511999616,
+      "max_eigenvalue_below_2EF_mev": 1446.8924712019084,
+      "sampled_P_with_subthreshold_states": 13,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 20000,
+      "nk": 180,
+      "potential_1P1_mev": 3.6257812812522907,
+      "min_eigenvalue_minus_2EF_mev": -466.19895981215336,
+      "max_eigenvalue_below_2EF_mev": 1443.256233745906,
+      "sampled_P_with_subthreshold_states": 13,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    },
+    {
+      "cutoff_mev": 30000,
+      "nk": 196,
+      "potential_1P1_mev": 3.625359275997169,
+      "min_eigenvalue_minus_2EF_mev": -466.53988125851924,
+      "max_eigenvalue_below_2EF_mev": 1442.9034968364285,
+      "sampled_P_with_subthreshold_states": 13,
+      "W1_range_mev": [
+        1713.4221868001055,
+        1831.9674635243396
+      ]
+    }
+  ]
+}

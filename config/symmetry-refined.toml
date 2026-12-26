@@ -1,0 +1,8 @@
+[grid]
+j_max = 8
+n_k = 8
+n_tail = 56
+n_theta = 80
+n_s = 8
+n_q = 8
+n_t = 3

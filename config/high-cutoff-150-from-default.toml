@@ -1,0 +1,6 @@
+# Extend the default 30 GeV calculation without moving its original nodes.
+[grid]
+k_max = 150000.0 # MeV
+tail_split = 30000.0 # MeV
+n_tail = 76 # 44 original nodes plus 32 new nodes
+n_tail_upper = 32

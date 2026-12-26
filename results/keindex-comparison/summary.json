@@ -1,0 +1,509 @@
+{
+  "reference": {
+    "repository": "https://github.com/keindex/DBHF",
+    "commit": "0139fd8d6cb0213e3d2c4059927bd9bb8e44588d",
+    "symmetric_matter_potential": "Bonn A"
+  },
+  "matched_2GeV_eos": [
+    {
+      "kf_fm_inv": 1.1,
+      "density_fm3": 0.08990566361863442,
+      "dbhf_default_J1_2GeV_MeV": -6.969980886114513,
+      "dbhf_J10_2GeV_MeV": -12.46733447283657,
+      "rbhf_J1_2GeV_MeV": -6.977878237688714,
+      "rbhf_J10_2GeV_MeV": -12.479351220739701,
+      "rbhf_minus_dbhf_J10_MeV": -0.012016747903132341,
+      "dbhf_J1_residual_MeV": 0.037741523904315954,
+      "dbhf_J10_residual_MeV": 0.03715723311282204,
+      "dbhf_J10_E20_E21_difference_MeV": 0.000649570084192419
+    },
+    {
+      "kf_fm_inv": 1.2,
+      "density_fm3": 0.1167220035559731,
+      "dbhf_default_J1_2GeV_MeV": -6.145863585074608,
+      "dbhf_J10_2GeV_MeV": -13.83573188366529,
+      "rbhf_J1_2GeV_MeV": -6.155810476189952,
+      "rbhf_J10_2GeV_MeV": -13.853854985316982,
+      "rbhf_minus_dbhf_J10_MeV": -0.018123101651692508,
+      "dbhf_J1_residual_MeV": 0.03721957501244333,
+      "dbhf_J10_residual_MeV": 0.035826550310105176,
+      "dbhf_J10_E20_E21_difference_MeV": 0.001533506713940369
+    },
+    {
+      "kf_fm_inv": 1.3,
+      "density_fm3": 0.14840176030814406,
+      "dbhf_default_J1_2GeV_MeV": -4.540099722360765,
+      "dbhf_J10_2GeV_MeV": -14.93861988455751,
+      "rbhf_J1_2GeV_MeV": -4.5554172737945,
+      "rbhf_J10_2GeV_MeV": -14.968427260516826,
+      "rbhf_minus_dbhf_J10_MeV": -0.029807375959315152,
+      "dbhf_J1_residual_MeV": 0.037950439981159434,
+      "dbhf_J10_residual_MeV": 0.03565683799530461,
+      "dbhf_J10_E20_E21_difference_MeV": 0.0020187411486176643
+    },
+    {
+      "kf_fm_inv": 1.35,
+      "density_fm3": 0.16619207146934456,
+      "dbhf_default_J1_2GeV_MeV": -3.345558021006127,
+      "dbhf_J10_2GeV_MeV": -15.301210206221867,
+      "rbhf_J1_2GeV_MeV": -3.366355428042638,
+      "rbhf_J10_2GeV_MeV": -15.340344434797071,
+      "rbhf_minus_dbhf_J10_MeV": -0.03913422857520388,
+      "dbhf_J1_residual_MeV": 0.04906481596827916,
+      "dbhf_J10_residual_MeV": 0.04591052351725011,
+      "dbhf_J10_E20_E21_difference_MeV": 0.0026459372777480894
+    },
+    {
+      "kf_fm_inv": 1.4,
+      "density_fm3": 0.18535021860971654,
+      "dbhf_default_J1_2GeV_MeV": -1.822335169211101,
+      "dbhf_J10_2GeV_MeV": -15.47108246985124,
+      "rbhf_J1_2GeV_MeV": -1.8523905536528105,
+      "rbhf_J10_2GeV_MeV": -15.52363522479141,
+      "rbhf_minus_dbhf_J10_MeV": -0.05255275494016942,
+      "dbhf_J1_residual_MeV": 0.0497123160092201,
+      "dbhf_J10_residual_MeV": 0.04599496484684096,
+      "dbhf_J10_E20_E21_difference_MeV": 0.003196889426362759
+    },
+    {
+      "kf_fm_inv": 1.5,
+      "density_fm3": 0.22797266319526,
+      "dbhf_default_J1_2GeV_MeV": 2.463329602707404,
+      "dbhf_J10_2GeV_MeV": -14.958077715076115,
+      "rbhf_J1_2GeV_MeV": 2.4034365267389575,
+      "rbhf_J10_2GeV_MeV": -15.04852189550845,
+      "rbhf_minus_dbhf_J10_MeV": -0.09044418043233549,
+      "dbhf_J1_residual_MeV": 0.03867598238645087,
+      "dbhf_J10_residual_MeV": 0.03424007176283794,
+      "dbhf_J10_E20_E21_difference_MeV": 0.0028366091570433127
+    },
+    {
+      "kf_fm_inv": 1.6,
+      "density_fm3": 0.27667437879934376,
+      "dbhf_default_J1_2GeV_MeV": 8.939853498060074,
+      "dbhf_J10_2GeV_MeV": -12.664327632536697,
+      "rbhf_J1_2GeV_MeV": 8.825268327016174,
+      "rbhf_J10_2GeV_MeV": -12.814122593527285,
+      "rbhf_minus_dbhf_J10_MeV": -0.14979496099058842,
+      "dbhf_J1_residual_MeV": 0.0386754566725358,
+      "dbhf_J10_residual_MeV": 0.03324401439306257,
+      "dbhf_J10_E20_E21_difference_MeV": 0.003165321643223251
+    }
+  ],
+  "jmax_scan_at_kf_1p35": [
+    {
+      "jmax": 1,
+      "E20_MeV": -3.3455600063881548
+    },
+    {
+      "jmax": 2,
+      "E20_MeV": -16.71298409297026
+    },
+    {
+      "jmax": 3,
+      "E20_MeV": -14.17904445169836
+    },
+    {
+      "jmax": 4,
+      "E20_MeV": -15.734106723654918
+    },
+    {
+      "jmax": 6,
+      "E20_MeV": -15.403327532372828
+    },
+    {
+      "jmax": 8,
+      "E20_MeV": -15.322497589517525
+    },
+    {
+      "jmax": 10,
+      "E20_MeV": -15.301269788787977
+    }
+  ],
+  "frozen_2GeV_fields_cutoff_scan": [
+    {
+      "cutoff_MeV": 2000,
+      "frozen_field_potential_MeV": -29.946686664642694,
+      "frozen_field_E20_MeV": -15.340344434797085,
+      "1P1_potential_MeV": 3.1600005150608808,
+      "J2_potential_sum_MeV": -12.430104193391738
+    },
+    {
+      "cutoff_MeV": 3000,
+      "frozen_field_potential_MeV": -30.067409253721944,
+      "frozen_field_E20_MeV": -15.461067023876335,
+      "1P1_potential_MeV": 3.04547102152126,
+      "J2_potential_sum_MeV": -12.430465455937643
+    },
+    {
+      "cutoff_MeV": 5000,
+      "frozen_field_potential_MeV": -30.73092267602901,
+      "frozen_field_E20_MeV": -16.1245804461834,
+      "1P1_potential_MeV": 2.3829646052736546,
+      "J2_potential_sum_MeV": -12.430485614099279
+    },
+    {
+      "cutoff_MeV": 30000,
+      "frozen_field_potential_MeV": -29.428901308960945,
+      "frozen_field_E20_MeV": -14.822559079115337,
+      "1P1_potential_MeV": 3.6851336814926063,
+      "J2_potential_sum_MeV": -12.4304860267531
+    }
+  ],
+  "nested_1P1_cutoff_scan": {
+    "8": [
+      {
+        "cutoff_mev": 2000,
+        "nk": 84,
+        "potential_1P1_mev": 3.160000515060883,
+        "min_eigenvalue_minus_2EF_mev": 3.965148607676383e-06,
+        "max_eigenvalue_below_2EF_mev": null,
+        "sampled_P_with_subthreshold_states": 0,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 3000,
+        "nk": 92,
+        "potential_1P1_mev": 3.045475213636168,
+        "min_eigenvalue_minus_2EF_mev": 3.965084260926233e-06,
+        "max_eigenvalue_below_2EF_mev": null,
+        "sampled_P_with_subthreshold_states": 0,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 5000,
+        "nk": 100,
+        "potential_1P1_mev": 2.384822409559142,
+        "min_eigenvalue_minus_2EF_mev": 3.964410552725894e-06,
+        "max_eigenvalue_below_2EF_mev": null,
+        "sampled_P_with_subthreshold_states": 0,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 7500,
+        "nk": 108,
+        "potential_1P1_mev": 4.170481970774366,
+        "min_eigenvalue_minus_2EF_mev": -249.5447344353422,
+        "max_eigenvalue_below_2EF_mev": 1667.3333445447324,
+        "sampled_P_with_subthreshold_states": 13,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 10000,
+        "nk": 116,
+        "potential_1P1_mev": 3.7127416742332375,
+        "min_eigenvalue_minus_2EF_mev": -405.86734851219126,
+        "max_eigenvalue_below_2EF_mev": 1505.662145257493,
+        "sampled_P_with_subthreshold_states": 13,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 15000,
+        "nk": 124,
+        "potential_1P1_mev": 3.6333014268329173,
+        "min_eigenvalue_minus_2EF_mev": -460.173406327722,
+        "max_eigenvalue_below_2EF_mev": 1449.4748268412254,
+        "sampled_P_with_subthreshold_states": 13,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 20000,
+        "nk": 132,
+        "potential_1P1_mev": 3.6288862086914526,
+        "min_eigenvalue_minus_2EF_mev": -463.6234850272265,
+        "max_eigenvalue_below_2EF_mev": 1445.9007095156842,
+        "sampled_P_with_subthreshold_states": 13,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 30000,
+        "nk": 140,
+        "potential_1P1_mev": 3.6284743048149295,
+        "min_eigenvalue_minus_2EF_mev": -463.95270987408526,
+        "max_eigenvalue_below_2EF_mev": 1445.5600899417018,
+        "sampled_P_with_subthreshold_states": 13,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      }
+    ],
+    "16": [
+      {
+        "cutoff_mev": 2000,
+        "nk": 84,
+        "potential_1P1_mev": 3.160000515060883,
+        "min_eigenvalue_minus_2EF_mev": 3.965148607676383e-06,
+        "max_eigenvalue_below_2EF_mev": null,
+        "sampled_P_with_subthreshold_states": 0,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 3000,
+        "nk": 100,
+        "potential_1P1_mev": 3.0454710192195242,
+        "min_eigenvalue_minus_2EF_mev": 3.965084260926233e-06,
+        "max_eigenvalue_below_2EF_mev": null,
+        "sampled_P_with_subthreshold_states": 0,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 5000,
+        "nk": 116,
+        "potential_1P1_mev": 2.38283010586008,
+        "min_eigenvalue_minus_2EF_mev": 3.964406914747087e-06,
+        "max_eigenvalue_below_2EF_mev": null,
+        "sampled_P_with_subthreshold_states": 0,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 7500,
+        "nk": 132,
+        "potential_1P1_mev": 4.162868906168393,
+        "min_eigenvalue_minus_2EF_mev": -251.0040634160148,
+        "max_eigenvalue_below_2EF_mev": 1665.8276375857129,
+        "sampled_P_with_subthreshold_states": 13,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 10000,
+        "nk": 148,
+        "potential_1P1_mev": 3.7095813736485903,
+        "min_eigenvalue_minus_2EF_mev": -407.8529857704025,
+        "max_eigenvalue_below_2EF_mev": 1503.6255953990285,
+        "sampled_P_with_subthreshold_states": 13,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 15000,
+        "nk": 164,
+        "potential_1P1_mev": 3.6302253553221067,
+        "min_eigenvalue_minus_2EF_mev": -462.6889511999616,
+        "max_eigenvalue_below_2EF_mev": 1446.8924712019084,
+        "sampled_P_with_subthreshold_states": 13,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 20000,
+        "nk": 180,
+        "potential_1P1_mev": 3.6257812812522907,
+        "min_eigenvalue_minus_2EF_mev": -466.19895981215336,
+        "max_eigenvalue_below_2EF_mev": 1443.256233745906,
+        "sampled_P_with_subthreshold_states": 13,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      },
+      {
+        "cutoff_mev": 30000,
+        "nk": 196,
+        "potential_1P1_mev": 3.625359275997169,
+        "min_eigenvalue_minus_2EF_mev": -466.53988125851924,
+        "max_eigenvalue_below_2EF_mev": 1442.9034968364285,
+        "sampled_P_with_subthreshold_states": 13,
+        "W1_range_mev": [
+          1713.4221868001055,
+          1831.9674635243396
+        ]
+      }
+    ]
+  },
+  "same_nodes_static_equation_probe": {
+    "commit": "0139fd8d6cb0213e3d2c4059927bd9bb8e44588d",
+    "kf_fm_inv": 1.35,
+    "jmax": 10,
+    "n_momentum": 24,
+    "n_angle": 24,
+    "probes": [
+      {
+        "indices": [
+          7,
+          12,
+          1
+        ],
+        "P_mev": 50.67413255651337,
+        "q_mev": 92.28697525500775,
+        "W_mev": [
+          1733.7785755935574,
+          637.8769166714873
+        ],
+        "relative_frobenius": {
+          "V": 7.350707896648007e-15,
+          "D": 1.4999100601502416e-16,
+          "G_antisym_W1": 7.489662994720278e-15,
+          "G_antisym_W2": 5.611591108501892e-15
+        }
+      },
+      {
+        "indices": [
+          25,
+          20,
+          4
+        ],
+        "P_mev": 145.65047440896706,
+        "q_mev": 214.07194009727024,
+        "W_mev": [
+          1826.4399971605992,
+          597.6290680554423
+        ],
+        "relative_frobenius": {
+          "V": 7.326475187216426e-15,
+          "D": 1.0622116713206551e-16,
+          "G_antisym_W1": 8.298693351763628e-15,
+          "G_antisym_W2": 5.449215952881875e-15
+        }
+      }
+    ]
+  },
+  "potential_parameters": {
+    "commit": "0139fd8d6cb0213e3d2c4059927bd9bb8e44588d",
+    "remote_MeV": 938.926,
+    "local_MeV": 938.926,
+    "remote_hbarc_MeV_fm": 197.3269804,
+    "local_hbarc_MeV_fm": 197.327,
+    "mesons": [
+      {
+        "meson": "pi",
+        "remote_mass_MeV": 138.03,
+        "local_mass_MeV": 138.03,
+        "remote_g2_over_4pi": 14.9,
+        "local_g2_over_4pi": 14.9,
+        "remote_cutoff_MeV": 1050.0,
+        "local_cutoff_MeV": 1050.0,
+        "remote_isovector": true,
+        "local_isovector": true,
+        "remote_tensor_ratio": 0.0,
+        "local_tensor_ratio": 0.0
+      },
+      {
+        "meson": "eta",
+        "remote_mass_MeV": 548.8,
+        "local_mass_MeV": 548.8,
+        "remote_g2_over_4pi": 7.0,
+        "local_g2_over_4pi": 7.0,
+        "remote_cutoff_MeV": 1500.0,
+        "local_cutoff_MeV": 1500.0,
+        "remote_isovector": false,
+        "local_isovector": false,
+        "remote_tensor_ratio": 0.0,
+        "local_tensor_ratio": 0.0
+      },
+      {
+        "meson": "sigma",
+        "remote_mass_MeV": 550.0,
+        "local_mass_MeV": 550.0,
+        "remote_g2_over_4pi": 8.3141,
+        "local_g2_over_4pi": 8.3141,
+        "remote_cutoff_MeV": 2000.0,
+        "local_cutoff_MeV": 2000.0,
+        "remote_isovector": false,
+        "local_isovector": false,
+        "remote_tensor_ratio": 0.0,
+        "local_tensor_ratio": 0.0
+      },
+      {
+        "meson": "delta",
+        "remote_mass_MeV": 983.0,
+        "local_mass_MeV": 983.0,
+        "remote_g2_over_4pi": 0.7709,
+        "local_g2_over_4pi": 0.7709,
+        "remote_cutoff_MeV": 2000.0,
+        "local_cutoff_MeV": 2000.0,
+        "remote_isovector": true,
+        "local_isovector": true,
+        "remote_tensor_ratio": 0.0,
+        "local_tensor_ratio": 0.0
+      },
+      {
+        "meson": "omega",
+        "remote_mass_MeV": 782.6,
+        "local_mass_MeV": 782.6,
+        "remote_g2_over_4pi": 20.0,
+        "local_g2_over_4pi": 20.0,
+        "remote_cutoff_MeV": 1500.0,
+        "local_cutoff_MeV": 1500.0,
+        "remote_isovector": false,
+        "local_isovector": false,
+        "remote_tensor_ratio": 0.0,
+        "local_tensor_ratio": 0.0
+      },
+      {
+        "meson": "rho",
+        "remote_mass_MeV": 769.0,
+        "local_mass_MeV": 769.0,
+        "remote_g2_over_4pi": 0.99,
+        "local_g2_over_4pi": 0.99,
+        "remote_cutoff_MeV": 1300.0,
+        "local_cutoff_MeV": 1300.0,
+        "remote_isovector": true,
+        "local_isovector": true,
+        "remote_tensor_ratio": 6.1,
+        "local_tensor_ratio": 6.1
+      }
+    ]
+  },
+  "refined_3GeV_comparison": {
+    "local_E20_MeV": -15.470172929614666,
+    "local_E21_MeV": -15.470167778304017,
+    "local_field_residual_MeV": 8.739345370756268e-05,
+    "remote_E20_MeV": -15.46879862524213,
+    "remote_E21_MeV": -15.468799709333439,
+    "remote_field_residual_MeV": 2.7268397786883725e-05,
+    "local_minus_remote_MeV": -0.0013743043725362725,
+    "local_fermi_fields_MeV": [
+      -380.86526609539607,
+      301.3827609473181,
+      -9.36914940752796
+    ],
+    "remote_fermi_fields_MeV": [
+      -380.8644667126779,
+      301.3801767837133,
+      -9.36892303624474
+    ]
+  },
+  "validation_scope": {
+    "user_repository_claim": "converged discretized fixed point; mesh and paper reproduction unvalidated",
+    "cutoff": "fixed-field and nested-grid checks do not establish an infinite-cutoff limit",
+    "local_high_density": "the 30 GeV Bonn A solve at kF=1.6 fm^-1 did not converge"
+  }
+}

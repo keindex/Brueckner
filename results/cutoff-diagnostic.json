@@ -1,0 +1,494 @@
+{
+  "kind": "fixed-mass-cutoff-diagnostic",
+  "schema_version": 1,
+  "units": {
+    "kf_fm_inv": [
+      "k_F",
+      "fm^-1"
+    ],
+    "density_fm3": [
+      "rho",
+      "fm^-3"
+    ],
+    "mass_ratio": [
+      "M_tilde/M",
+      "1"
+    ],
+    "effective_mass_mev": [
+      "M_tilde",
+      "MeV"
+    ],
+    "scalar_mev": [
+      "U_S",
+      "MeV"
+    ],
+    "vector_mev": [
+      "U_V",
+      "MeV"
+    ],
+    "kinetic_mev": [
+      "T/A (minus M)",
+      "MeV"
+    ],
+    "potential_mev": [
+      "V/A",
+      "MeV"
+    ],
+    "energy_mev": [
+      "E/A (minus M)",
+      "MeV"
+    ],
+    "waves_mev": [
+      "(V/A)_LSJ",
+      "MeV"
+    ],
+    "field_residual_mev": [
+      "abs(U_S(fit) - U_S(input))",
+      "MeV"
+    ],
+    "linear_residual": [
+      "relative ladder residual",
+      "1"
+    ],
+    "min_reciprocal_gain": [
+      "minimum reciprocal ladder RHS gain",
+      "1"
+    ],
+    "spectrum": {
+      "p_fm_inv": [
+        "p",
+        "fm^-1"
+      ],
+      "u_mev": [
+        "U(p)",
+        "MeV"
+      ],
+      "epsilon_mev": [
+        "epsilon_p (with M)",
+        "MeV"
+      ]
+    },
+    "a_np_fm": [
+      "a_np",
+      "fm"
+    ],
+    "a_t_fm": [
+      "a_t",
+      "fm"
+    ],
+    "incompressibility_mev": [
+      "K",
+      "MeV"
+    ]
+  },
+  "constants": {
+    "hbar_c_mev_fm": 197.327,
+    "free_mass_mev": 938.926
+  },
+  "method": "Positive-energy Bonn OBE + angle-averaged Thompson DBHF, symmetric matter",
+  "source": "Brockmann and Machleidt, The Dirac-Brueckner Approach, Tables 2–5, 7–8",
+  "environment": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "mesons": {
+    "B": [
+      {
+        "name": "pi",
+        "mass": 138.03,
+        "coupling": 14.6,
+        "cutoff": 1200,
+        "isovector": true,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "eta",
+        "mass": 548.8,
+        "coupling": 5,
+        "cutoff": 1500,
+        "isovector": false,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "rho",
+        "mass": 769.0,
+        "coupling": 0.95,
+        "cutoff": 1300,
+        "isovector": true,
+        "tensor_ratio": 6.1
+      },
+      {
+        "name": "omega",
+        "mass": 782.6,
+        "coupling": 20,
+        "cutoff": 1500,
+        "isovector": false,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "delta",
+        "mass": 983.0,
+        "coupling": 3.1155,
+        "cutoff": 1500,
+        "isovector": true,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "sigma",
+        "mass": 550.0,
+        "coupling": 8.0769,
+        "cutoff": 2000,
+        "isovector": false,
+        "tensor_ratio": 0.0
+      }
+    ]
+  },
+  "kf_fm_inv": 1.35,
+  "effective_mass_mev": 571.9609878898292,
+  "mass_grid": {
+    "j_max": 8,
+    "n_k": 8,
+    "n_tail": 44,
+    "n_theta": 72,
+    "n_s": 8,
+    "n_q": 7,
+    "n_t": 2,
+    "k_max": 30000.0,
+    "exponent": 1
+  },
+  "mass_settings": {
+    "fit_low": 0.0,
+    "fit_high": 1.0,
+    "tolerance": 0.001,
+    "max_iterations": 20,
+    "initial_mass_ratio": 0.65,
+    "angle_average_start": false
+  },
+  "description": "Bonn B, fixed effective mass from the default solution, J <= 1 only.",
+  "cutoff_study": [
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 3000,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.209675046814336,
+        "3P0": -1.1350821975886565,
+        "1P1": 3.185219606578202,
+        "3P1": 12.560058634907339,
+        "3S1": -16.86833499064131,
+        "3D1": 1.2808346431157518
+      },
+      "linear_residual": 1.8784767095175452e-15,
+      "min_reciprocal_gain": 0.19470043221053857
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 4000,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.209939547931217,
+        "3P0": -1.1350824134732878,
+        "1P1": 2.9342330837336505,
+        "3P1": 12.56003175554701,
+        "3S1": -16.86841098758968,
+        "3D1": 1.2808342592394157
+      },
+      "linear_residual": 2.2036835986068836e-15,
+      "min_reciprocal_gain": 0.1397095464095319
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 5000,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.210018562831102,
+        "3P0": -1.135082417269086,
+        "1P1": 1.9021497534493124,
+        "3P1": 12.560022190385434,
+        "3S1": -16.86843263233554,
+        "3D1": 1.2808341462122963
+      },
+      "linear_residual": 5.403179447564398e-15,
+      "min_reciprocal_gain": 0.042634058962488015
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 5500,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.210034347032842,
+        "3P0": -1.1350824179991832,
+        "1P1": -7.298181757513198,
+        "3P1": 12.56001993616156,
+        "3S1": -16.868437146718435,
+        "3D1": 1.280834121820439
+      },
+      "linear_residual": 2.996835667586382e-13,
+      "min_reciprocal_gain": 0.0004327252286984213
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 6000,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.210043738060783,
+        "3P0": -1.1350824194814426,
+        "1P1": 6.369971805660099,
+        "3P1": 12.560018503766333,
+        "3S1": -16.868439882878874,
+        "3D1": 1.2808341068763134
+      },
+      "linear_residual": 4.325665152903486e-14,
+      "min_reciprocal_gain": 0.005033607505854956
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 6500,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.210049538657458,
+        "3P0": -1.1350824212951398,
+        "1P1": 4.668378132475758,
+        "3P1": 12.560017574773564,
+        "3S1": -16.86844160377577,
+        "3D1": 1.280834097454846
+      },
+      "linear_residual": 1.2731735799725452e-14,
+      "min_reciprocal_gain": 0.02245822149606573
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 7000,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.210053237777302,
+        "3P0": -1.1350824231104866,
+        "1P1": 4.252288357896184,
+        "3P1": 12.560016960440336,
+        "3S1": -16.86844272135622,
+        "3D1": 1.2808340913596312
+      },
+      "linear_residual": 1.503457030619213e-14,
+      "min_reciprocal_gain": 0.035734657141677874
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 8000,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.21005729317349,
+        "3P0": -1.1350824261615529,
+        "1P1": 3.9573892632123595,
+        "3P1": 12.560016263221938,
+        "3S1": -16.868443977716268,
+        "3D1": 1.2808340845917938
+      },
+      "linear_residual": 1.5857702346134623e-14,
+      "min_reciprocal_gain": 0.05322410244917715
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 10000,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.210060161122257,
+        "3P0": -1.1350824296463145,
+        "1P1": 3.792550327518394,
+        "3P1": 12.56001575402675,
+        "3S1": -16.86844490637352,
+        "3D1": 1.280834079755636
+      },
+      "linear_residual": 1.0437166165148341e-14,
+      "min_reciprocal_gain": 0.06820506839102276
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 12000,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.210060976496614,
+        "3P0": -1.135082431072383,
+        "1P1": 3.749082966247383,
+        "3P1": 12.560015609006037,
+        "3S1": -16.868445185612803,
+        "3D1": 1.280834078379222
+      },
+      "linear_residual": 1.2690873755268559e-14,
+      "min_reciprocal_gain": 0.07205533938361262
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 20000,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.21006145787923,
+        "3P0": -1.135082432137589,
+        "1P1": 3.7308520155115596,
+        "3P1": 12.560015530940028,
+        "3S1": -16.868445363003552,
+        "3D1": 1.2808340775582083
+      },
+      "linear_residual": 1.2144301997981849e-14,
+      "min_reciprocal_gain": 0.07043482154835894
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 30000,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.210061500600162,
+        "3P0": -1.1350824322822266,
+        "1P1": 3.7332567429109895,
+        "3P1": 12.560015530738612,
+        "3S1": -16.868445385391603,
+        "3D1": 1.2808340774667175
+      },
+      "linear_residual": 9.718428432312679e-15,
+      "min_reciprocal_gain": 0.06799653899155911
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 40000,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.210061514496168,
+        "3P0": -1.135082432363048,
+        "1P1": 3.7358443980418965,
+        "3P1": 12.560015534312136,
+        "3S1": -16.86844539812535,
+        "3D1": 1.2808340774317841
+      },
+      "linear_residual": 7.587007545671462e-15,
+      "min_reciprocal_gain": 0.06689954644332355
+    },
+    {
+      "grid": {
+        "j_max": 1,
+        "n_k": 12,
+        "n_tail": 64,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 60000,
+        "exponent": 1
+      },
+      "waves_mev": {
+        "1S0": -16.21006153084071,
+        "3P0": -1.135082432503404,
+        "1P1": 3.7402649089478475,
+        "3P1": 12.56001554122059,
+        "3S1": -16.868445420483763,
+        "3D1": 1.2808340773978641
+      },
+      "linear_residual": 9.016223773057059e-15,
+      "min_reciprocal_gain": 0.06498980205503134
+    }
+  ]
+}

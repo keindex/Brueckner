@@ -1,0 +1,114 @@
+{
+  "A": {
+    "points": [
+      {
+        "potential": "A",
+        "kf_fm_inv": 1.5,
+        "density_fm3": 0.22797266319526,
+        "iterations": 4,
+        "residual_mev": 165.78473605828447,
+        "status": "failed",
+        "error": "nonmonotonic hole spectrum at Fermi surface",
+        "seconds": 8.176504499977455,
+        "file": "A-1.500000000.json"
+      },
+      {
+        "potential": "A",
+        "kf_fm_inv": 1.55,
+        "density_fm3": 0.2515382818240738,
+        "iterations": 5,
+        "residual_mev": 47.9026922899709,
+        "status": "failed",
+        "error": "nonmonotonic hole spectrum at Fermi surface",
+        "seconds": 8.941111999971326,
+        "file": "A-1.550000000.json"
+      },
+      {
+        "potential": "A",
+        "kf_fm_inv": 1.6,
+        "density_fm3": 0.27667437879934376,
+        "iterations": 19,
+        "residual_mev": 40218.30699278302,
+        "status": "failed",
+        "error": "nonpositive Dirac mass",
+        "seconds": 23.618388400005642,
+        "file": "A-1.600000000.json"
+      },
+      {
+        "potential": "A",
+        "kf_fm_inv": 1.65,
+        "density_fm3": 0.30343161471289104,
+        "iterations": 11,
+        "residual_mev": 362.73995919614094,
+        "status": "failed",
+        "error": "nonmonotonic hole spectrum at Fermi surface",
+        "seconds": 13.731245199975092,
+        "file": "A-1.650000000.json"
+      },
+      {
+        "potential": "A",
+        "kf_fm_inv": 1.7,
+        "density_fm3": 0.331860650156537,
+        "energy_mev": -13.780562566386443,
+        "mass_ratio": 0.3173793711901762,
+        "fermi_fields_mev": [
+          -640.9302565258927,
+          563.8516215571277,
+          -71.00059773962347
+        ],
+        "kinetic_mev": -15.052285191416104,
+        "potential_mev": 1.27172262502966,
+        "spectrum_energy_mev": -13.780562023021503,
+        "energy_difference_mev": -5.433649405972574e-07,
+        "iterations": 31,
+        "residual_mev": 2.7743972736971045e-05,
+        "status": "converged",
+        "seconds": 47.984452199947555,
+        "file": "A-1.700000000.json"
+      },
+      {
+        "potential": "A",
+        "kf_fm_inv": 1.75,
+        "density_fm3": 0.36201214572210266,
+        "energy_mev": -8.06999622824737,
+        "mass_ratio": 0.2816542216228445,
+        "fermi_fields_mev": [
+          -674.4735283085491,
+          616.8851507578215,
+          -88.53061497457773
+        ],
+        "kinetic_mev": -23.578641056443757,
+        "potential_mev": 15.508644828196388,
+        "spectrum_energy_mev": -8.070001184122248,
+        "energy_difference_mev": 4.955874878476152e-06,
+        "iterations": 19,
+        "residual_mev": 2.3007813865660864e-05,
+        "status": "converged",
+        "seconds": 31.08974660001695,
+        "file": "A-1.750000000.json"
+      },
+      {
+        "potential": "A",
+        "kf_fm_inv": 1.78,
+        "density_fm3": 0.3809508987261612,
+        "energy_mev": -4.636026890364221,
+        "mass_ratio": 0.26017021904540744,
+        "fermi_fields_mev": [
+          -694.6454169125718,
+          650.1493497794046,
+          -101.08222110900856
+        ],
+        "kinetic_mev": -29.144288959032906,
+        "potential_mev": 24.508262068668685,
+        "spectrum_energy_mev": -4.636031160523885,
+        "energy_difference_mev": 4.270159664088169e-06,
+        "iterations": 22,
+        "residual_mev": 1.6392431689382647e-05,
+        "status": "converged",
+        "seconds": 32.7196262999787,
+        "file": "A-1.780000000.json"
+      }
+    ],
+    "saturation": null
+  }
+}

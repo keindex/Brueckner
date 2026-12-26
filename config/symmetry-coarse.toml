@@ -1,0 +1,9 @@
+# Diagnostic grid only: not a converged symmetry-energy prediction.
+[grid]
+j_max = 4
+n_k = 6
+n_tail = 32
+n_theta = 56
+n_s = 4
+n_q = 4
+n_t = 2

@@ -1,0 +1,328 @@
+{
+  "kind": "vacuum",
+  "schema_version": 1,
+  "units": {
+    "kf_fm_inv": [
+      "k_F",
+      "fm^-1"
+    ],
+    "density_fm3": [
+      "rho",
+      "fm^-3"
+    ],
+    "mass_ratio": [
+      "M_tilde/M",
+      "1"
+    ],
+    "effective_mass_mev": [
+      "M_tilde",
+      "MeV"
+    ],
+    "scalar_mev": [
+      "U_S",
+      "MeV"
+    ],
+    "vector_mev": [
+      "U_V",
+      "MeV"
+    ],
+    "kinetic_mev": [
+      "T/A (minus M)",
+      "MeV"
+    ],
+    "potential_mev": [
+      "V/A",
+      "MeV"
+    ],
+    "energy_mev": [
+      "E/A (minus M)",
+      "MeV"
+    ],
+    "waves_mev": [
+      "(V/A)_LSJ",
+      "MeV"
+    ],
+    "field_residual_mev": [
+      "abs(U_S(fit) - U_S(input))",
+      "MeV"
+    ],
+    "linear_residual": [
+      "relative ladder residual",
+      "1"
+    ],
+    "min_reciprocal_gain": [
+      "minimum reciprocal ladder RHS gain",
+      "1"
+    ],
+    "spectrum": {
+      "p_fm_inv": [
+        "p",
+        "fm^-1"
+      ],
+      "u_mev": [
+        "U(p)",
+        "MeV"
+      ],
+      "epsilon_mev": [
+        "epsilon_p (with M)",
+        "MeV"
+      ]
+    },
+    "a_np_fm": [
+      "a_np",
+      "fm"
+    ],
+    "a_t_fm": [
+      "a_t",
+      "fm"
+    ],
+    "incompressibility_mev": [
+      "K",
+      "MeV"
+    ]
+  },
+  "constants": {
+    "hbar_c_mev_fm": 197.327,
+    "free_mass_mev": 938.926
+  },
+  "method": "Positive-energy Bonn OBE + angle-averaged Thompson DBHF, symmetric matter",
+  "source": "Brockmann and Machleidt, The Dirac-Brueckner Approach, Tables 2–5, 7–8",
+  "environment": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "mesons": {
+    "A": [
+      {
+        "name": "pi",
+        "mass": 138.03,
+        "coupling": 14.9,
+        "cutoff": 1050,
+        "isovector": true,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "eta",
+        "mass": 548.8,
+        "coupling": 7,
+        "cutoff": 1500,
+        "isovector": false,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "rho",
+        "mass": 769.0,
+        "coupling": 0.99,
+        "cutoff": 1300,
+        "isovector": true,
+        "tensor_ratio": 6.1
+      },
+      {
+        "name": "omega",
+        "mass": 782.6,
+        "coupling": 20,
+        "cutoff": 1500,
+        "isovector": false,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "delta",
+        "mass": 983.0,
+        "coupling": 0.7709,
+        "cutoff": 2000,
+        "isovector": true,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "sigma",
+        "mass": 550.0,
+        "coupling": 8.3141,
+        "cutoff": 2000,
+        "isovector": false,
+        "tensor_ratio": 0.0
+      }
+    ],
+    "B": [
+      {
+        "name": "pi",
+        "mass": 138.03,
+        "coupling": 14.6,
+        "cutoff": 1200,
+        "isovector": true,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "eta",
+        "mass": 548.8,
+        "coupling": 5,
+        "cutoff": 1500,
+        "isovector": false,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "rho",
+        "mass": 769.0,
+        "coupling": 0.95,
+        "cutoff": 1300,
+        "isovector": true,
+        "tensor_ratio": 6.1
+      },
+      {
+        "name": "omega",
+        "mass": 782.6,
+        "coupling": 20,
+        "cutoff": 1500,
+        "isovector": false,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "delta",
+        "mass": 983.0,
+        "coupling": 3.1155,
+        "cutoff": 1500,
+        "isovector": true,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "sigma",
+        "mass": 550.0,
+        "coupling": 8.0769,
+        "cutoff": 2000,
+        "isovector": false,
+        "tensor_ratio": 0.0
+      }
+    ],
+    "C": [
+      {
+        "name": "pi",
+        "mass": 138.03,
+        "coupling": 14.6,
+        "cutoff": 1300,
+        "isovector": true,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "eta",
+        "mass": 548.8,
+        "coupling": 3,
+        "cutoff": 1500,
+        "isovector": false,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "rho",
+        "mass": 769.0,
+        "coupling": 0.95,
+        "cutoff": 1300,
+        "isovector": true,
+        "tensor_ratio": 6.1
+      },
+      {
+        "name": "omega",
+        "mass": 782.6,
+        "coupling": 20,
+        "cutoff": 1500,
+        "isovector": false,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "delta",
+        "mass": 983.0,
+        "coupling": 5.0742,
+        "cutoff": 1500,
+        "isovector": true,
+        "tensor_ratio": 0.0
+      },
+      {
+        "name": "sigma",
+        "mass": 550.0,
+        "coupling": 8.0279,
+        "cutoff": 1800,
+        "isovector": false,
+        "tensor_ratio": 0.0
+      }
+    ]
+  },
+  "vacuum": [
+    {
+      "potential": "A",
+      "grid": {
+        "j_max": 1,
+        "n_k": 40,
+        "n_tail": 40,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 12000,
+        "exponent": 1
+      },
+      "a_np_fm": -23.752705147352533,
+      "a_t_fm": 5.482380478811634,
+      "linear_residual": 1.1099462822183603e-14,
+      "min_reciprocal_gain": 0.009289509100373477,
+      "paper": {
+        "a_np_fm": -23.752,
+        "a_t_fm": 5.482
+      },
+      "delta": {
+        "a_np_fm": -0.000705147352533686,
+        "a_t_fm": 0.0003804788116337221
+      }
+    },
+    {
+      "potential": "B",
+      "grid": {
+        "j_max": 1,
+        "n_k": 40,
+        "n_tail": 40,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 12000,
+        "exponent": 1
+      },
+      "a_np_fm": -23.746957151195996,
+      "a_t_fm": 5.475079426090102,
+      "linear_residual": 1.0669141471767102e-14,
+      "min_reciprocal_gain": 0.009196739001319827,
+      "paper": {
+        "a_np_fm": -23.747,
+        "a_t_fm": 5.474
+      },
+      "delta": {
+        "a_np_fm": 4.2848804003625673e-05,
+        "a_t_fm": 0.0010794260901016983
+      }
+    },
+    {
+      "potential": "C",
+      "grid": {
+        "j_max": 1,
+        "n_k": 40,
+        "n_tail": 40,
+        "n_theta": 96,
+        "n_s": 8,
+        "n_q": 7,
+        "n_t": 2,
+        "k_max": 12000,
+        "exponent": 1
+      },
+      "a_np_fm": -23.740320380750305,
+      "a_t_fm": 5.4766339771938695,
+      "linear_residual": 9.480918266131486e-15,
+      "min_reciprocal_gain": 0.009341172437533386,
+      "paper": {
+        "a_np_fm": -23.74,
+        "a_t_fm": 5.475
+      },
+      "delta": {
+        "a_np_fm": -0.00032038075030627056,
+        "a_t_fm": 0.0016339771938698178
+      }
+    }
+  ]
+}

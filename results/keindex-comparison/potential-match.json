@@ -1,0 +1,87 @@
+{
+  "commit": "0139fd8d6cb0213e3d2c4059927bd9bb8e44588d",
+  "remote_MeV": 938.926,
+  "local_MeV": 938.926,
+  "remote_hbarc_MeV_fm": 197.3269804,
+  "local_hbarc_MeV_fm": 197.327,
+  "mesons": [
+    {
+      "meson": "pi",
+      "remote_mass_MeV": 138.03,
+      "local_mass_MeV": 138.03,
+      "remote_g2_over_4pi": 14.9,
+      "local_g2_over_4pi": 14.9,
+      "remote_cutoff_MeV": 1050.0,
+      "local_cutoff_MeV": 1050.0,
+      "remote_isovector": true,
+      "local_isovector": true,
+      "remote_tensor_ratio": 0.0,
+      "local_tensor_ratio": 0.0
+    },
+    {
+      "meson": "eta",
+      "remote_mass_MeV": 548.8,
+      "local_mass_MeV": 548.8,
+      "remote_g2_over_4pi": 7.0,
+      "local_g2_over_4pi": 7.0,
+      "remote_cutoff_MeV": 1500.0,
+      "local_cutoff_MeV": 1500.0,
+      "remote_isovector": false,
+      "local_isovector": false,
+      "remote_tensor_ratio": 0.0,
+      "local_tensor_ratio": 0.0
+    },
+    {
+      "meson": "sigma",
+      "remote_mass_MeV": 550.0,
+      "local_mass_MeV": 550.0,
+      "remote_g2_over_4pi": 8.3141,
+      "local_g2_over_4pi": 8.3141,
+      "remote_cutoff_MeV": 2000.0,
+      "local_cutoff_MeV": 2000.0,
+      "remote_isovector": false,
+      "local_isovector": false,
+      "remote_tensor_ratio": 0.0,
+      "local_tensor_ratio": 0.0
+    },
+    {
+      "meson": "delta",
+      "remote_mass_MeV": 983.0,
+      "local_mass_MeV": 983.0,
+      "remote_g2_over_4pi": 0.7709,
+      "local_g2_over_4pi": 0.7709,
+      "remote_cutoff_MeV": 2000.0,
+      "local_cutoff_MeV": 2000.0,
+      "remote_isovector": true,
+      "local_isovector": true,
+      "remote_tensor_ratio": 0.0,
+      "local_tensor_ratio": 0.0
+    },
+    {
+      "meson": "omega",
+      "remote_mass_MeV": 782.6,
+      "local_mass_MeV": 782.6,
+      "remote_g2_over_4pi": 20.0,
+      "local_g2_over_4pi": 20.0,
+      "remote_cutoff_MeV": 1500.0,
+      "local_cutoff_MeV": 1500.0,
+      "remote_isovector": false,
+      "local_isovector": false,
+      "remote_tensor_ratio": 0.0,
+      "local_tensor_ratio": 0.0
+    },
+    {
+      "meson": "rho",
+      "remote_mass_MeV": 769.0,
+      "local_mass_MeV": 769.0,
+      "remote_g2_over_4pi": 0.99,
+      "local_g2_over_4pi": 0.99,
+      "remote_cutoff_MeV": 1300.0,
+      "local_cutoff_MeV": 1300.0,
+      "remote_isovector": true,
+      "local_isovector": true,
+      "remote_tensor_ratio": 6.1,
+      "local_tensor_ratio": 6.1
+    }
+  ]
+}

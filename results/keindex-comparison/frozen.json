@@ -1,0 +1,805 @@
+{
+  "kf_fm_inv": 1.35,
+  "sets": [
+    {
+      "cutoff_mev": 2000,
+      "fields_cutoff_mev": 2000,
+      "kinetic_mev": 14.606342229845609,
+      "potential_mev": -29.946686664642694,
+      "waves": [
+        {
+          "J": 0,
+          "T": 1,
+          "channel": "1S0",
+          "potential_mev": -16.374580588427264
+        },
+        {
+          "J": 0,
+          "T": 1,
+          "channel": "3P0",
+          "potential_mev": -1.1772313488879491
+        },
+        {
+          "J": 1,
+          "T": 0,
+          "channel": "3S1-3D1",
+          "potential_mev": -17.16325685503847
+        },
+        {
+          "J": 1,
+          "T": 0,
+          "channel": "1P1",
+          "potential_mev": 3.1600005150608808
+        },
+        {
+          "J": 1,
+          "T": 1,
+          "channel": "3P1",
+          "potential_mev": 12.658076516315973
+        },
+        {
+          "J": 2,
+          "T": 0,
+          "channel": "3D2",
+          "potential_mev": -3.57828648083989
+        },
+        {
+          "J": 2,
+          "T": 1,
+          "channel": "1D2",
+          "potential_mev": -2.042478387687761
+        },
+        {
+          "J": 2,
+          "T": 1,
+          "channel": "3P2-3F2",
+          "potential_mev": -6.809339324864088
+        },
+        {
+          "J": 3,
+          "T": 0,
+          "channel": "3D3-3G3",
+          "potential_mev": 0.17497251931428578
+        },
+        {
+          "J": 3,
+          "T": 0,
+          "channel": "1F3",
+          "potential_mev": 0.7588804373798802
+        },
+        {
+          "J": 3,
+          "T": 1,
+          "channel": "3F3",
+          "potential_mev": 1.4470396335220173
+        },
+        {
+          "J": 4,
+          "T": 0,
+          "channel": "3G4",
+          "potential_mev": -0.644478286937807
+        },
+        {
+          "J": 4,
+          "T": 1,
+          "channel": "1G4",
+          "potential_mev": -0.3833242585908703
+        },
+        {
+          "J": 4,
+          "T": 1,
+          "channel": "3F4-3H4",
+          "potential_mev": -0.3566437874172342
+        },
+        {
+          "J": 5,
+          "T": 0,
+          "channel": "3G5-3I5",
+          "potential_mev": 0.09994039168752523
+        },
+        {
+          "J": 5,
+          "T": 0,
+          "channel": "1H5",
+          "potential_mev": 0.1870599306989466
+        },
+        {
+          "J": 5,
+          "T": 1,
+          "channel": "3H5",
+          "potential_mev": 0.2957915915842254
+        },
+        {
+          "J": 6,
+          "T": 0,
+          "channel": "3I6",
+          "potential_mev": -0.14164493159371613
+        },
+        {
+          "J": 6,
+          "T": 1,
+          "channel": "1I6",
+          "potential_mev": -0.09471939797426379
+        },
+        {
+          "J": 6,
+          "T": 1,
+          "channel": "3H6-3K6",
+          "potential_mev": -0.048568377950546644
+        },
+        {
+          "J": 7,
+          "T": 0,
+          "channel": "3I7-3L7",
+          "potential_mev": 0.020657284077249694
+        },
+        {
+          "J": 7,
+          "T": 0,
+          "channel": "1K7",
+          "potential_mev": 0.04829588477494499
+        },
+        {
+          "J": 7,
+          "T": 1,
+          "channel": "3K7",
+          "potential_mev": 0.06923081576823759
+        },
+        {
+          "J": 8,
+          "T": 0,
+          "channel": "3L8",
+          "potential_mev": -0.03453166228158414
+        },
+        {
+          "J": 8,
+          "T": 1,
+          "channel": "1L8",
+          "potential_mev": -0.02492087592318945
+        },
+        {
+          "J": 8,
+          "T": 1,
+          "channel": "3K8-3M8",
+          "potential_mev": -0.00964652858138512
+        },
+        {
+          "J": 9,
+          "T": 0,
+          "channel": "3L9-3N9",
+          "potential_mev": 0.004493804478025428
+        },
+        {
+          "J": 9,
+          "T": 0,
+          "channel": "1M9",
+          "potential_mev": 0.012968090959450417
+        },
+        {
+          "J": 9,
+          "T": 1,
+          "channel": "3M9",
+          "potential_mev": 0.017476500456334983
+        },
+        {
+          "J": 10,
+          "T": 0,
+          "channel": "3N10",
+          "potential_mev": -0.008959125608917864
+        },
+        {
+          "J": 10,
+          "T": 1,
+          "channel": "1N10",
+          "potential_mev": -0.006803370009501142
+        },
+        {
+          "J": 10,
+          "T": 1,
+          "channel": "3M10-3O10",
+          "potential_mev": -0.00215699210623484
+        }
+      ]
+    },
+    {
+      "cutoff_mev": 3000,
+      "fields_cutoff_mev": 2000,
+      "kinetic_mev": 14.606342229845609,
+      "potential_mev": -30.067409253721944,
+      "waves": [
+        {
+          "J": 0,
+          "T": 1,
+          "channel": "1S0",
+          "potential_mev": -16.37479760615386
+        },
+        {
+          "J": 0,
+          "T": 1,
+          "channel": "3P0",
+          "potential_mev": -1.1772400470863453
+        },
+        {
+          "J": 1,
+          "T": 0,
+          "channel": "3S1-3D1",
+          "potential_mev": -17.16872684826431
+        },
+        {
+          "J": 1,
+          "T": 0,
+          "channel": "1P1",
+          "potential_mev": 3.04547102152126
+        },
+        {
+          "J": 1,
+          "T": 1,
+          "channel": "3P1",
+          "potential_mev": 12.657957578018124
+        },
+        {
+          "J": 2,
+          "T": 0,
+          "channel": "3D2",
+          "potential_mev": -3.578288892266803
+        },
+        {
+          "J": 2,
+          "T": 1,
+          "channel": "1D2",
+          "potential_mev": -2.0424818829343137
+        },
+        {
+          "J": 2,
+          "T": 1,
+          "channel": "3P2-3F2",
+          "potential_mev": -6.809694680736526
+        },
+        {
+          "J": 3,
+          "T": 0,
+          "channel": "3D3-3G3",
+          "potential_mev": 0.17495662143595586
+        },
+        {
+          "J": 3,
+          "T": 0,
+          "channel": "1F3",
+          "potential_mev": 0.7588794452415073
+        },
+        {
+          "J": 3,
+          "T": 1,
+          "channel": "3F3",
+          "potential_mev": 1.447039402895572
+        },
+        {
+          "J": 4,
+          "T": 0,
+          "channel": "3G4",
+          "potential_mev": -0.6444782882857011
+        },
+        {
+          "J": 4,
+          "T": 1,
+          "channel": "1G4",
+          "potential_mev": -0.3833242673456582
+        },
+        {
+          "J": 4,
+          "T": 1,
+          "channel": "3F4-3H4",
+          "potential_mev": -0.3566438411115938
+        },
+        {
+          "J": 5,
+          "T": 0,
+          "channel": "3G5-3I5",
+          "potential_mev": 0.09994039076145123
+        },
+        {
+          "J": 5,
+          "T": 0,
+          "channel": "1H5",
+          "potential_mev": 0.1870599306197487
+        },
+        {
+          "J": 5,
+          "T": 1,
+          "channel": "3H5",
+          "potential_mev": 0.2957915915023689
+        },
+        {
+          "J": 6,
+          "T": 0,
+          "channel": "3I6",
+          "potential_mev": -0.1416449315967397
+        },
+        {
+          "J": 6,
+          "T": 1,
+          "channel": "1I6",
+          "potential_mev": -0.09471939797740402
+        },
+        {
+          "J": 6,
+          "T": 1,
+          "channel": "3H6-3K6",
+          "potential_mev": -0.04856837796204477
+        },
+        {
+          "J": 7,
+          "T": 0,
+          "channel": "3I7-3L7",
+          "potential_mev": 0.020657284077219597
+        },
+        {
+          "J": 7,
+          "T": 0,
+          "channel": "1K7",
+          "potential_mev": 0.04829588477493493
+        },
+        {
+          "J": 7,
+          "T": 1,
+          "channel": "3K7",
+          "potential_mev": 0.0692308157682148
+        },
+        {
+          "J": 8,
+          "T": 0,
+          "channel": "3L8",
+          "potential_mev": -0.034531662281585586
+        },
+        {
+          "J": 8,
+          "T": 1,
+          "channel": "1L8",
+          "potential_mev": -0.024920875923190037
+        },
+        {
+          "J": 8,
+          "T": 1,
+          "channel": "3K8-3M8",
+          "potential_mev": -0.009646528581386057
+        },
+        {
+          "J": 9,
+          "T": 0,
+          "channel": "3L9-3N9",
+          "potential_mev": 0.0044938044780254
+        },
+        {
+          "J": 9,
+          "T": 0,
+          "channel": "1M9",
+          "potential_mev": 0.012968090959450413
+        },
+        {
+          "J": 9,
+          "T": 1,
+          "channel": "3M9",
+          "potential_mev": 0.017476500456334976
+        },
+        {
+          "J": 10,
+          "T": 0,
+          "channel": "3N10",
+          "potential_mev": -0.008959125608917864
+        },
+        {
+          "J": 10,
+          "T": 1,
+          "channel": "1N10",
+          "potential_mev": -0.006803370009501142
+        },
+        {
+          "J": 10,
+          "T": 1,
+          "channel": "3M10-3O10",
+          "potential_mev": -0.0021569921062348394
+        }
+      ]
+    },
+    {
+      "cutoff_mev": 5000,
+      "fields_cutoff_mev": 2000,
+      "kinetic_mev": 14.606342229845609,
+      "potential_mev": -30.73092267602901,
+      "waves": [
+        {
+          "J": 0,
+          "T": 1,
+          "channel": "1S0",
+          "potential_mev": -16.375149384626205
+        },
+        {
+          "J": 0,
+          "T": 1,
+          "channel": "3P0",
+          "potential_mev": -1.1772402035887368
+        },
+        {
+          "J": 1,
+          "T": 0,
+          "channel": "3S1-3D1",
+          "potential_mev": -17.16932903836452
+        },
+        {
+          "J": 1,
+          "T": 0,
+          "channel": "1P1",
+          "potential_mev": 2.3829646052736546
+        },
+        {
+          "J": 1,
+          "T": 1,
+          "channel": "3P1",
+          "potential_mev": 12.657925680764333
+        },
+        {
+          "J": 2,
+          "T": 0,
+          "channel": "3D2",
+          "potential_mev": -3.5782889394576696
+        },
+        {
+          "J": 2,
+          "T": 1,
+          "channel": "1D2",
+          "potential_mev": -2.042481985390043
+        },
+        {
+          "J": 2,
+          "T": 1,
+          "channel": "3P2-3F2",
+          "potential_mev": -6.809714689251567
+        },
+        {
+          "J": 3,
+          "T": 0,
+          "channel": "3D3-3G3",
+          "potential_mev": 0.17495600448007628
+        },
+        {
+          "J": 3,
+          "T": 0,
+          "channel": "1F3",
+          "potential_mev": 0.7588792612871001
+        },
+        {
+          "J": 3,
+          "T": 1,
+          "channel": "3F3",
+          "potential_mev": 1.4470393785234648
+        },
+        {
+          "J": 4,
+          "T": 0,
+          "channel": "3G4",
+          "potential_mev": -0.6444782883130494
+        },
+        {
+          "J": 4,
+          "T": 1,
+          "channel": "1G4",
+          "potential_mev": -0.3833242673491466
+        },
+        {
+          "J": 4,
+          "T": 1,
+          "channel": "3F4-3H4",
+          "potential_mev": -0.35664384131751214
+        },
+        {
+          "J": 5,
+          "T": 0,
+          "channel": "3G5-3I5",
+          "potential_mev": 0.09994039071759199
+        },
+        {
+          "J": 5,
+          "T": 0,
+          "channel": "1H5",
+          "potential_mev": 0.18705993061665852
+        },
+        {
+          "J": 5,
+          "T": 1,
+          "channel": "3H5",
+          "potential_mev": 0.29579159149941403
+        },
+        {
+          "J": 6,
+          "T": 0,
+          "channel": "3I6",
+          "potential_mev": -0.14164493159674593
+        },
+        {
+          "J": 6,
+          "T": 1,
+          "channel": "1I6",
+          "potential_mev": -0.09471939797740497
+        },
+        {
+          "J": 6,
+          "T": 1,
+          "channel": "3H6-3K6",
+          "potential_mev": -0.04856837796206539
+        },
+        {
+          "J": 7,
+          "T": 0,
+          "channel": "3I7-3L7",
+          "potential_mev": 0.020657284077218393
+        },
+        {
+          "J": 7,
+          "T": 0,
+          "channel": "1K7",
+          "potential_mev": 0.04829588477493484
+        },
+        {
+          "J": 7,
+          "T": 1,
+          "channel": "3K7",
+          "potential_mev": 0.06923081576821462
+        },
+        {
+          "J": 8,
+          "T": 0,
+          "channel": "3L8",
+          "potential_mev": -0.034531662281585586
+        },
+        {
+          "J": 8,
+          "T": 1,
+          "channel": "1L8",
+          "potential_mev": -0.024920875923190037
+        },
+        {
+          "J": 8,
+          "T": 1,
+          "channel": "3K8-3M8",
+          "potential_mev": -0.009646528581386059
+        },
+        {
+          "J": 9,
+          "T": 0,
+          "channel": "3L9-3N9",
+          "potential_mev": 0.0044938044780254
+        },
+        {
+          "J": 9,
+          "T": 0,
+          "channel": "1M9",
+          "potential_mev": 0.012968090959450413
+        },
+        {
+          "J": 9,
+          "T": 1,
+          "channel": "3M9",
+          "potential_mev": 0.017476500456334976
+        },
+        {
+          "J": 10,
+          "T": 0,
+          "channel": "3N10",
+          "potential_mev": -0.008959125608917864
+        },
+        {
+          "J": 10,
+          "T": 1,
+          "channel": "1N10",
+          "potential_mev": -0.006803370009501142
+        },
+        {
+          "J": 10,
+          "T": 1,
+          "channel": "3M10-3O10",
+          "potential_mev": -0.0021569921062348394
+        }
+      ]
+    },
+    {
+      "cutoff_mev": 30000,
+      "fields_cutoff_mev": 2000,
+      "kinetic_mev": 14.606342229845609,
+      "potential_mev": -29.428901308960945,
+      "waves": [
+        {
+          "J": 0,
+          "T": 1,
+          "channel": "1S0",
+          "potential_mev": -16.3751932117348
+        },
+        {
+          "J": 0,
+          "T": 1,
+          "channel": "3P0",
+          "potential_mev": -1.1772402392880839
+        },
+        {
+          "J": 1,
+          "T": 0,
+          "channel": "3S1-3D1",
+          "potential_mev": -17.169426549450158
+        },
+        {
+          "J": 1,
+          "T": 0,
+          "channel": "1P1",
+          "potential_mev": 3.6851336814926063
+        },
+        {
+          "J": 1,
+          "T": 1,
+          "channel": "3P1",
+          "potential_mev": 12.65791978550199
+        },
+        {
+          "J": 2,
+          "T": 0,
+          "channel": "3D2",
+          "potential_mev": -3.578288948660653
+        },
+        {
+          "J": 2,
+          "T": 1,
+          "channel": "1D2",
+          "potential_mev": -2.0424819967635295
+        },
+        {
+          "J": 2,
+          "T": 1,
+          "channel": "3P2-3F2",
+          "potential_mev": -6.809715081328917
+        },
+        {
+          "J": 3,
+          "T": 0,
+          "channel": "3D3-3G3",
+          "potential_mev": 0.17495599276958226
+        },
+        {
+          "J": 3,
+          "T": 0,
+          "channel": "1F3",
+          "potential_mev": 0.7588792463230466
+        },
+        {
+          "J": 3,
+          "T": 1,
+          "channel": "3F3",
+          "potential_mev": 1.4470393778822959
+        },
+        {
+          "J": 4,
+          "T": 0,
+          "channel": "3G4",
+          "potential_mev": -0.6444782883303628
+        },
+        {
+          "J": 4,
+          "T": 1,
+          "channel": "1G4",
+          "potential_mev": -0.38332426735403546
+        },
+        {
+          "J": 4,
+          "T": 1,
+          "channel": "3F4-3H4",
+          "potential_mev": -0.3566438413204101
+        },
+        {
+          "J": 5,
+          "T": 0,
+          "channel": "3G5-3I5",
+          "potential_mev": 0.09994039071725888
+        },
+        {
+          "J": 5,
+          "T": 0,
+          "channel": "1H5",
+          "potential_mev": 0.187059930616677
+        },
+        {
+          "J": 5,
+          "T": 1,
+          "channel": "3H5",
+          "potential_mev": 0.2957915914994151
+        },
+        {
+          "J": 6,
+          "T": 0,
+          "channel": "3I6",
+          "potential_mev": -0.14164493159676061
+        },
+        {
+          "J": 6,
+          "T": 1,
+          "channel": "1I6",
+          "potential_mev": -0.09471939797740712
+        },
+        {
+          "J": 6,
+          "T": 1,
+          "channel": "3H6-3K6",
+          "potential_mev": -0.048568377962064195
+        },
+        {
+          "J": 7,
+          "T": 0,
+          "channel": "3I7-3L7",
+          "potential_mev": 0.02065728407721852
+        },
+        {
+          "J": 7,
+          "T": 0,
+          "channel": "1K7",
+          "potential_mev": 0.04829588477493485
+        },
+        {
+          "J": 7,
+          "T": 1,
+          "channel": "3K7",
+          "potential_mev": 0.06923081576821462
+        },
+        {
+          "J": 8,
+          "T": 0,
+          "channel": "3L8",
+          "potential_mev": -0.03453166228158559
+        },
+        {
+          "J": 8,
+          "T": 1,
+          "channel": "1L8",
+          "potential_mev": -0.024920875923190037
+        },
+        {
+          "J": 8,
+          "T": 1,
+          "channel": "3K8-3M8",
+          "potential_mev": -0.009646528581386059
+        },
+        {
+          "J": 9,
+          "T": 0,
+          "channel": "3L9-3N9",
+          "potential_mev": 0.0044938044780254
+        },
+        {
+          "J": 9,
+          "T": 0,
+          "channel": "1M9",
+          "potential_mev": 0.012968090959450413
+        },
+        {
+          "J": 9,
+          "T": 1,
+          "channel": "3M9",
+          "potential_mev": 0.017476500456334976
+        },
+        {
+          "J": 10,
+          "T": 0,
+          "channel": "3N10",
+          "potential_mev": -0.008959125608917864
+        },
+        {
+          "J": 10,
+          "T": 1,
+          "channel": "1N10",
+          "potential_mev": -0.006803370009501142
+        },
+        {
+          "J": 10,
+          "T": 1,
+          "channel": "3M10-3O10",
+          "potential_mev": -0.0021569921062348394
+        }
+      ]
+    }
+  ]
+}

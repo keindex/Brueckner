@@ -1,0 +1,4 @@
+potential,density_fm3,order,unit,value_mev,finite_window_estimate_mev,status,window_spread_mev,grid_shift_mev,tolerance_shift_mev,target_mev,parity_error_indicator_mev,reasons
+B,0.16,2,MeV,,28.76594899198633,unresolved,0.13619581366150513,0.20736526946630107,8.308376209242851e-11,0.1,1.8729086643297182e-09,grid shift exceeds numerical target; fit-window/order variation exceeds numerical target
+B,0.16,4,MeV,,0.8390308805050379,unresolved,12.412515226506123,11.184909081444157,1.0260357896640926e-08,0.02,4.2950578867924125e-08,grid shift exceeds numerical target; fit-window/order variation exceeds numerical target
+B,0.16,6,MeV,,-4.316323079727398,unresolved,389.1906586804605,332.695005850567,6.478594514192082e-07,0.02,3.380367344011923e-07,grid shift exceeds numerical target; fit-window/order variation exceeds numerical target
